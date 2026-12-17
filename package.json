@@ -1,0 +1,12 @@
+{
+  "name": "calculadora-crossfit",
+  "version": "1.0.0",
+  "description": "Calculadora de calorías y macronutrientes para CrossFit (HTML, CSS y JavaScript sin dependencias)",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/calc.test.js",
+    "test:e2e": "node tests/e2e.js",
+    "start": "npx serve ."
+  },
+  "license": "UNLICENSED"
+}

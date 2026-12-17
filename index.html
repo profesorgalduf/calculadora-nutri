@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de calorías para CrossFit</title>
+<meta name="description" content="Calculadora de calorías y macronutrientes para CrossFit: tasa basal, factor de actividad, objetivos y comparativa de repartos de macros.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="top"><div class="w">
+  <h1>Calculadora de calorías para CrossFit</h1>
+  <p>Calcula tu gasto con el método del vídeo de Toni NutriEntreno (tasa basal × factor de actividad) y compáralo con lo que dicen las guías y otros referentes del CrossFit.</p>
+</div></header>
+
+<main class="w">
+<form id="form" autocomplete="off">
+  <p class="note" style="margin:0 0 14px">Vienen rellenos con valores de ejemplo: cámbialos por los tuyos. Se guardan en este navegador.</p>
+
+  <fieldset>
+    <legend>Tus datos</legend>
+    <div class="q" style="margin-top:0">Sexo</div>
+    <div class="seg" role="radiogroup">
+      <input type="radio" name="sex" id="sx-h" value="h" checked><label for="sx-h">Hombre</label>
+      <input type="radio" name="sex" id="sx-m" value="m"><label for="sx-m">Mujer</label>
+    </div>
+    <div class="f2" style="margin-top:14px">
+      <label class="t" for="kg">Peso (kg)<input type="number" id="kg" min="30" max="250" step="0.1" value="75" inputmode="decimal"></label>
+      <label class="t" for="cm">Altura (cm)<input type="number" id="cm" min="120" max="230" step="1" value="175" inputmode="numeric"></label>
+      <label class="t" for="age">Edad (años)<input type="number" id="age" min="16" max="90" step="1" value="32" inputmode="numeric"></label>
+      <label class="t" for="bf">% de grasa <small>opcional</small><input type="number" id="bf" min="3" max="60" step="0.1" value="" placeholder="p. ej. 18" inputmode="decimal"></label>
+    </div>
+    <label class="t" for="eq" style="margin-top:12px">Ecuación de tasa basal
+      <select id="eq">
+        <option value="hb84">Harris-Benedict revisada (1984) · la del vídeo</option>
+        <option value="hb19">Harris-Benedict original (1919)</option>
+        <option value="th">ten Haaf y Weijs (2014) · la más precisa en deportistas</option>
+        <option value="mif">Mifflin-St Jeor (1990)</option>
+        <option value="thm">ten Haaf con masa magra · necesita % de grasa</option>
+        <option value="cun">Cunningham (1980) · necesita % de grasa</option>
+      </select>
+    </label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Checklist de actividad</legend>
+    <div class="q" style="margin-top:0">Tu trabajo</div>
+    <div class="seg" role="radiogroup">
+      <input type="radio" name="job" id="job-s" value="s" checked><label for="job-s">Sentado la mayor parte</label>
+      <input type="radio" name="job" id="job-p" value="p"><label for="job-p">De pie o caminando</label>
+      <input type="radio" name="job" id="job-f" value="f"><label for="job-f">Físico (obra, almacén, campo)</label>
+    </div>
+    <div class="q">Pasos al día, sin contar el entreno</div>
+    <div class="seg" role="radiogroup">
+      <input type="radio" name="steps" id="st-a" value="a"><label for="st-a">Menos de 5.000</label>
+      <input type="radio" name="steps" id="st-b" value="b" checked><label for="st-b">5.000–9.999</label>
+      <input type="radio" name="steps" id="st-c" value="c"><label for="st-c">10.000–14.999</label>
+      <input type="radio" name="steps" id="st-d" value="d"><label for="st-d">15.000 o más</label>
+    </div>
+    <div class="chk" style="margin-top:12px">
+      <input type="checkbox" id="walk"><label for="walk">Voy al trabajo o al box andando o en bici</label>
+    </div>
+    <div class="f2" style="margin-top:14px">
+      <label class="t" for="days">Entrenos por semana
+        <select id="days"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option></select>
+      </label>
+      <label class="t" for="dur">Minutos por sesión
+        <select id="dur"><option value="45">45</option><option value="60" selected>60</option><option value="75">75</option><option value="90">90</option><option value="120">120</option></select>
+      </label>
+    </div>
+    <div class="q">Cómo son tus sesiones</div>
+    <div class="seg" role="radiogroup">
+      <input type="radio" name="int" id="in-m" value="m"><label for="in-m">Técnica y fuerza</label>
+      <input type="radio" name="int" id="in-d" value="d" checked><label for="in-d">WOD duro o doble sesión</label>
+    </div>
+    <p class="note">La escala del factor depende de la ecuación: con Harris-Benedict se usa la del vídeo (1,2–2,5) y con las demás, la FAO/OMS (1,40–2,40). Toni da los extremos de su escala (1,2 y 2,5) pero no la tabla intermedia, que solo enseña en pantalla. Los pasos intermedios son una interpolación. La escala FAO/OMS es la calibrada con agua doblemente marcada.</p>
+  </fieldset>
+
+  <fieldset>
+    <legend>Objetivo</legend>
+    <div class="seg obj" role="radiogroup" id="objs"></div>
+    <label class="t" for="def" id="defwrap" style="margin-top:12px">Tamaño del déficit
+      <select id="def"><option value="200">Suave: −200 kcal/día</option><option value="350" selected>Moderado: −350 kcal/día</option><option value="500">Alto: −500 kcal/día</option></select>
+    </label>
+    <label class="t" for="rate" id="ratewrap" style="margin-top:12px">Ritmo de pérdida de peso
+      <select id="rate"><option value="0.5" selected>Suave: 0,5 % del peso por semana</option><option value="0.75">Moderado: 0,75 % por semana</option><option value="1">Rápido: 1 % por semana</option></select>
+    </label>
+    <label class="t" for="sur" id="surwrap" style="margin-top:12px">Tamaño del superávit
+      <select id="sur"><option value="10" selected>+10 % · avanzados o para ganar menos grasa</option><option value="15">+15 %</option><option value="20">+20 % · principiantes</option></select>
+    </label>
+    <label class="t" for="rep" style="margin-top:12px">Reparto de macronutrientes aplicado
+      <select id="rep"></select>
+    </label>
+    <p class="note">Al cambiar de objetivo se aplica su reparto por defecto; luego puedes elegir otro.</p>
+  </fieldset>
+  <button type="button" class="btn" id="reset">Volver a los valores de ejemplo</button>
+</form>
+
+<section class="res" aria-live="polite">
+  <div class="big">
+    <div class="lb" id="r-lab">Calorías objetivo al día</div>
+    <div class="k" id="r-k">—</div>
+    <div class="chain" id="r-chain"></div>
+  </div>
+  <div class="scale">
+    <h3>Tu factor de actividad</h3>
+    <div class="trk" id="trk"><div class="band" style="left:15.38%;width:76.92%"></div></div>
+    <div class="ticks"><span>1,2</span><span>1,4</span><span>1,8</span><span>2,2</span><span>2,5</span></div>
+    <p class="note" id="r-fac"></p>
+  </div>
+  <div class="mac">
+    <div class="donut" id="r-donut"></div>
+    <div id="r-mac"></div>
+  </div>
+  <div class="warns" id="r-warn"></div>
+  <div class="tim" id="r-tim"></div>
+</section>
+</main>
+
+<section class="cmp"><div class="w">
+  <h2>Cómo reparten los macros las guías, Toni y otros referentes</h2>
+  <div class="leg"><span><i style="background:var(--cp)"></i>Proteína</span><span><i style="background:var(--ch)"></i>Hidratos</span><span><i style="background:var(--cg)"></i>Grasa</span><span class="mute">Gramos calculados para tus calorías objetivo. El marcado es el reparto aplicado.</span></div>
+  <div class="pies" id="pies"></div>
+  <p class="note">Mat Fraser no publica un reparto: prioriza la calidad y luego las calorías (6.000-7.000 kcal en temporada de Games), por eso no aparece. Los datos de atletas son declaraciones en entrevistas y cambian según la temporada.</p>
+</div></section>
+
+<section class="how"><div class="w cols">
+  <div>
+    <h3>Cómo se calcula</h3>
+    <ul>
+      <li>Tasa basal con la ecuación elegida. Harris-Benedict revisada: <code>88,362 + 13,397·P + 4,799·A − 5,677·E</code> (hombres) y <code>447,593 + 9,247·P + 3,098·A − 4,330·E</code> (mujeres).</li>
+      <li>ten Haaf: <code>11,936·P + 587,728·A(m) − 8,129·E + 191,027·(hombre) + 29,279</code>. Fue la más precisa en un metaanálisis con deportistas: acierta dentro de ±10 % en el 80 % de los casos.</li>
+      <li>Escala del vídeo: 1,2 + trabajo (0 / 0,3 / 0,6) + pasos (0 / 0,1 / 0,2 / 0,3) + andar o bici (0,1) + 0,1 por cada entreno por encima de 3 (máx. 0,3). Así, oficina + menos de 5.000 pasos + coche + 3 entrenos da 1,2, y obra + 15.000 pasos + andando + 6 entrenos da 2,5, los dos extremos que pone Toni.</li>
+      <li>Escala FAO/OMS: base 1,40 / 1,55 / 1,80 + pasos (hasta 0,20) + 0,05 si vas andando + 0,03 por sesión de técnica o 0,05 por WOD duro (ajustado a la duración), con tope de 2,40.</li>
+      <li>Mantenimiento = tasa basal × factor.</li>
+      <li>Pérdida de peso: se resta el déficit que da el ritmo elegido (0,5-1 % del peso por semana, a 7.700 kcal por kg). Es el rango de Helms et al. para conservar músculo.</li>
+      <li>Ganancia de masa muscular: se suma un 10-20 % al mantenimiento, con el objetivo de ganar un 0,25-0,5 % del peso por semana (Iraki et al. 2019). Los avanzados deberían quedarse en el extremo bajo.</li>
+      <li>Objetivo de Toni: se resta el déficit elegido; Toni habla de déficits de 200 a 500 kcal.</li>
+      <li>Reparto «Evidencia para ti»: proteína 1,8 g/kg en mantenimiento y para ganar músculo (más allá de ~1,6 g/kg no se gana más masa magra, según Morton et al.), unos 2,5 g/kg de masa magra para perder peso, grasa al menos el 20 % de las calorías o 0,8 g/kg y los hidratos completan el resto.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Fuentes</h3>
+    <ul>
+      <li><a href="https://www.youtube.com/watch?v=3YgVAWSusUA">Toni NutriEntreno: «Calcula tus propias Calorías»</a></li>
+      <li><a href="https://link.springer.com/article/10.1007/s40279-023-01896-z">Ecuaciones de gasto en reposo en deportistas (Sports Medicine 2023)</a></li>
+      <li><a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0108460">ten Haaf y Weijs 2014 (PLOS ONE)</a></li>
+      <li><a href="https://www.fao.org/4/y5686e/y5686e07.htm">FAO/OMS/UNU 2004: necesidades de energía y PAL</a></li>
+      <li><a href="https://www.dietitians.ca/DietitiansOfCanada/media/Documents/Resources/noap-position-paper.pdf">ACSM/AND/DC 2016: nutrición y rendimiento deportivo</a></li>
+      <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5477153/">ISSN 2017: proteína y ejercicio</a></li>
+      <li><a href="https://nap.nationalacademies.org/read/11537/chapter/7">National Academies: rangos aceptables de macronutrientes</a></li>
+      <li><a href="https://www.tandfonline.com/doi/full/10.1080/15502783.2025.2509674">Ingesta en practicantes de CrossFit: revisión JISSN 2025</a></li>
+      <li><a href="https://link.springer.com/article/10.1186/1550-2783-11-20">Helms et al. 2014: ritmo de pérdida de peso y proteína en déficit</a></li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6680710">Iraki et al. 2019: nutrición para ganar músculo</a></li>
+      <li><a href="https://www.frontiersin.org/articles/10.3389/fnut.2019.00131/full">Slater et al. 2019: superávit y ganancia muscular</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/28698222/">Morton et al. 2018: proteína y masa muscular (metaanálisis)</a></li>
+      <li><a href="https://stillmed.olympics.com/media/Documents/Athletes/Medical-Scientific/Consensus-Statements/REDs/BJSM-IOC-consensus-statement-on-Relative-Energy-Deficiency-in-Sport-REDs.pdf">Consenso del COI 2023 sobre REDs</a></li>
+    </ul>
+  </div>
+</div></section>
+<footer><div class="w">Estimación orientativa, no un plan médico. Incluso la mejor ecuación falla más de un 10 % en una de cada cinco personas. Úsala como punto de partida, ajusta según cómo evolucione tu peso en 2-3 semanas y, si tienes alguna condición de salud, consulta con un dietista-nutricionista.</div></footer>
+<div class="mbar" id="mbar"></div>
+
+<script src="js/calc.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
