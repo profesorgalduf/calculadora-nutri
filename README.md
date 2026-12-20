@@ -23,8 +23,37 @@ index.html        página
 css/styles.css    estilos
 js/calc.js        lógica de cálculo pura (navegador y Node)
 js/app.js         interfaz: lee el formulario y pinta resultados
+js/comidas.js     suma nutrientes de una comida (lógica pura, navegador y Node)
+data/             base de datos de alimentos y comidas (JSON)
+tools/            scripts para importar datos
 tests/            tests unitarios (node:test) y de navegador (Playwright)
 ```
+
+## Base de datos de comidas
+
+Segunda parte (en construcción): calcular calorías, macros y micronutrientes de las comidas.
+
+- `data/alimentos.json`: alimentos con sus valores **por 100 g**, raciones caseras, fuente y fiabilidad.
+- `data/comidas.json`: comidas habituales como lista de ingredientes (`{ "alimento": id, "g": 150 }` o `{ "alimento": id, "racion": "cucharada", "cantidad": 1 }`). Los totales no se guardan, se calculan.
+- `data/fuentes/ciqual-seleccion.json`: qué alimentos se traen de Ciqual, con su nombre en español, alias y raciones.
+
+Un nutriente que la fuente no da se deja fuera (no a 0), y la calculadora lo marca como incompleto.
+Fuentes previstas: Ciqual (principal), USDA FoodData Central, Open Food Facts para envasados y,
+como último recurso, estimación con IA marcada con `"fiabilidad": "baja"`.
+
+### Añadir o cambiar alimentos de Ciqual
+
+1. Descarga `Table Ciqual 2025_ENG_2025_11_03.xlsx` de [Zenodo](https://doi.org/10.5281/zenodo.17550133).
+2. Añade el alimento a `data/fuentes/ciqual-seleccion.json` con su código Ciqual (búscalo en [ciqual.anses.fr](https://ciqual.anses.fr/)).
+3. Regenera y comprueba:
+
+```bash
+pip install openpyxl
+python3 tools/importar_ciqual.py "Table Ciqual 2025_ENG_2025_11_03.xlsx"
+npm test
+```
+
+Datos de composición: ANSES, Table de composition nutritionnelle des aliments Ciqual 2025, licencia CC BY 4.0.
 
 ## Tests
 
