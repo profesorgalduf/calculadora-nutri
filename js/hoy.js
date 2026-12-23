@@ -1,7 +1,8 @@
 /*
  * Cuadro «Calorías de hoy»: añadir comidas y ver lo comido hoy frente al objetivo de la calculadora.
  * Usa window.Comidas (js/comidas.js), los JSON de data/ y el resultado que publica js/app.js.
- * Lo comido se guarda en este navegador (localStorage), un registro por fecha.
+ * Sin sesión, lo comido se guarda en este navegador (localStorage, un registro por fecha).
+ * Con sesión iniciada se guarda en Supabase (js/nube.js), que comparte con la API para otras apps.
  */
 (function () {
   'use strict';
@@ -15,6 +16,10 @@
   let ALIMENTOS = null, COMIDAS = [], errorDatos = null;
   let objetivo = window.CalcResultado || null;
   let lineas = []; // ingredientes del formulario: { alimento, unidad: 'g' | nombre de ración, cantidad }
+  let HOY = []; // entradas del día, de Supabase o del navegador
+  let errorNube = null;
+  const N = window.Nube;
+  const enNube = () => !!(N && N.usuario);
 
   // ---- Guardado del día ----
   function leerHistorial() {
@@ -23,11 +28,49 @@
   function guardarHistorial(h) {
     try { localStorage.setItem(KEY, JSON.stringify(C.podarHistorial(h, C.fechaLocal()))); } catch (e) { /* sin almacenamiento */ }
   }
-  const entradasHoy = () => leerHistorial()[C.fechaLocal()] || [];
-  function setEntradasHoy(lista) {
+  const entradasHoy = () => HOY;
+
+  async function refrescar() {
+    const fecha = C.fechaLocal();
+    try {
+      HOY = enNube() ? await N.listar(fecha) : (leerHistorial()[fecha] || []);
+      errorNube = null;
+    } catch (e) {
+      errorNube = `No se pudo leer de Supabase (${e.message}).`;
+    }
+    pintarCuadro();
+    if ($('dlg-ver').open) pintarVer();
+  }
+
+  async function anadirEntrada(entrada) {
+    if (enNube()) {
+      await N.anadir([entrada]);
+    } else {
+      const h = leerHistorial();
+      (h[entrada.fecha] = h[entrada.fecha] || []).push({ ...entrada, id: `${Date.now()}` });
+      guardarHistorial(h);
+    }
+    await refrescar();
+  }
+
+  async function borrarEntrada(id) {
+    if (enNube()) await N.borrar(id);
+    else {
+      const h = leerHistorial(), f = C.fechaLocal();
+      h[f] = (h[f] || []).filter(x => x.id !== id);
+      guardarHistorial(h);
+    }
+    await refrescar();
+  }
+
+  /** Al iniciar sesión, sube a Supabase lo apuntado en este navegador y lo borra de aquí. */
+  async function subirLocal() {
     const h = leerHistorial();
-    h[C.fechaLocal()] = lista;
-    guardarHistorial(h);
+    const pendientes = Object.entries(h).flatMap(([fecha, lista]) => lista.map(e => ({ fecha, hora: e.hora, momento: e.momento,
+      nombre: e.nombre, ingredientes: e.ingredientes, origen: 'web' })));
+    if (!pendientes.length) return;
+    await N.anadir(pendientes);
+    try { localStorage.removeItem(KEY); } catch (e) { /* sin almacenamiento */ }
   }
 
   // ---- Datos ----
@@ -71,6 +114,16 @@
       $('h-bar').style.width = '0';
     }
     $('h-mac').textContent = `P ${nf(Math.round(R.total.proteina_g))} g · HC ${nf(Math.round(R.total.hidratos_g))} g · G ${nf(Math.round(R.total.grasa_g))} g`;
+    pintarSync();
+  }
+
+  function pintarSync() {
+    const el = $('h-sync');
+    if (!N || !N.disponible) { el.textContent = 'Guardado en este navegador.'; return; }
+    if (errorNube) { el.innerHTML = `<span class="err">${esc(errorNube)}</span>`; return; }
+    el.innerHTML = enNube()
+      ? `Sincronizado con tu cuenta (${esc(N.usuario.email || '')}) · <button type="button" class="lnk" id="h-salir">Salir</button>`
+      : 'Guardado solo en este navegador · <button type="button" class="lnk" id="h-entrar">Entrar para sincronizar</button>';
   }
 
   // ---- Añadir comida ----
@@ -131,17 +184,21 @@
     $('a-guardar').disabled = !lineas.some(l => gramosLinea(l) > 0);
   }
 
-  function guardarComida() {
+  async function guardarComida() {
     const ing = lineas.map(l => ({ alimento: l.alimento, g: Math.round(gramosLinea(l) * 10) / 10 })).filter(i => i.g > 0);
     if (!ing.length) return;
     const nombre = $('a-nombre').value.trim() || ing.map(i => porId(i.alimento).nombre).slice(0, 3).join(', ');
     const ahora = new Date();
-    const lista = entradasHoy();
-    lista.push({ id: `${ahora.getTime()}`, hora: `${String(ahora.getHours()).padStart(2, '0')}:${String(ahora.getMinutes()).padStart(2, '0')}`,
-      momento: $('a-momento').value, nombre, ingredientes: ing });
-    setEntradasHoy(lista);
-    $('dlg-add').close();
-    pintarCuadro();
+    const entrada = { fecha: C.fechaLocal(ahora), hora: `${String(ahora.getHours()).padStart(2, '0')}:${String(ahora.getMinutes()).padStart(2, '0')}`,
+      momento: $('a-momento').value, nombre, ingredientes: ing };
+    $('a-guardar').disabled = true;
+    try {
+      await anadirEntrada(entrada);
+      $('dlg-add').close();
+    } catch (e) {
+      $('a-total').innerHTML = `<span class="err">No se pudo guardar: ${esc(e.message)}</span>`;
+      $('a-guardar').disabled = false;
+    }
   }
 
   // ---- Ver comida de hoy ----
@@ -183,7 +240,50 @@
       <h3>Comidas</h3><ul class="ents">${items}</ul>
       <h3>Micronutrientes y otros</h3><table class="mic">${micros}</table>
       ${R.incompletos.some(k => MICROS.includes(k)) ? '<p class="note">* Falta el dato en algún alimento de la fuente, así que el total real puede ser algo mayor.</p>' : ''}
-      <p class="note">Valores de la tabla Ciqual 2025 (ANSES). Lo apuntado se guarda solo en este navegador.</p>`;
+      <p class="note">Valores de la tabla Ciqual 2025 (ANSES). ${enNube() ? 'Lo apuntado se guarda en tu cuenta.' : 'Lo apuntado se guarda solo en este navegador.'}</p>`;
+  }
+
+  // ---- Cuenta y claves de API ----
+  async function pintarClaves() {
+    const caja = $('k-caja');
+    if (!enNube()) {
+      caja.innerHTML = '<p class="note">Entra con tu email para crear claves y añadir comidas desde otras apps o una IA.</p>';
+      return;
+    }
+    try {
+      const claves = await N.listarClaves();
+      const f = d => d ? new Date(d).toLocaleString('es-ES', { dateStyle: 'short', timeStyle: 'short' }) : 'nunca';
+      caja.innerHTML = `<ul class="claves">${claves.map(k => `<li data-id="${esc(k.id)}"><span><b>${esc(k.nombre)}</b><small>Creada ${f(k.creado)} · último uso ${f(k.ultimo_uso)}</small></span><button type="button" class="x">Borrar</button></li>`).join('') || '<li class="vacio">Todavía no hay claves.</li>'}</ul>
+        <div class="f2" style="margin-top:10px"><input type="text" id="k-nombre" placeholder="Nombre, p. ej. ChatGPT o Atajos" maxlength="60" aria-label="Nombre de la clave"><button type="button" class="btn" id="k-crear">Crear clave</button></div>
+        <p class="note">Endpoint: <code>${esc(N.API)}</code>. Instrucciones en el README del repositorio.</p>`;
+    } catch (e) {
+      caja.innerHTML = `<p class="err">${esc(e.message)}</p>`;
+    }
+  }
+
+  async function crearClave() {
+    $('k-crear').disabled = true;
+    try {
+      const clave = await N.crearClave($('k-nombre').value.trim());
+      await pintarClaves();
+      $('k-caja').insertAdjacentHTML('afterbegin', `<div class="nueva"><p><b>Copia la clave ahora:</b> no se vuelve a mostrar.</p><div class="f2"><input type="text" readonly value="${esc(clave)}" id="k-valor" aria-label="Clave nueva"><button type="button" class="btn y" id="k-copiar">Copiar</button></div></div>`);
+      $('k-valor').select();
+    } catch (e) {
+      $('k-caja').insertAdjacentHTML('afterbegin', `<p class="err">${esc(e.message)}</p>`);
+    }
+  }
+
+  async function entrar() {
+    const email = $('e-email').value.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { $('e-msg').textContent = 'Escribe un email válido.'; return; }
+    $('e-enviar').disabled = true;
+    try {
+      await N.entrar(email);
+      $('e-msg').textContent = 'Te he enviado un enlace. Ábrelo en este mismo navegador para entrar.';
+    } catch (e) {
+      $('e-msg').textContent = `No se pudo enviar: ${e.message}`;
+    }
+    $('e-enviar').disabled = false;
   }
 
   // ---- Eventos ----
@@ -226,18 +326,42 @@
     pintarLineas();
   });
   $('a-guardar').addEventListener('click', guardarComida);
-  $('v-cuerpo').addEventListener('click', e => {
+  $('v-cuerpo').addEventListener('click', async e => {
     if (!e.target.classList.contains('x')) return;
-    const id = e.target.closest('li').dataset.id;
-    setEntradasHoy(entradasHoy().filter(x => x.id !== id));
-    pintarVer();
-    pintarCuadro();
+    e.target.disabled = true;
+    try { await borrarEntrada(e.target.closest('li').dataset.id); } catch (err) { errorNube = `No se pudo borrar (${err.message}).`; e.target.disabled = false; pintarSync(); }
+  });
+  $('h-sync').addEventListener('click', async e => {
+    if (e.target.id === 'h-entrar') { $('e-msg').textContent = ''; $('dlg-entrar').showModal(); $('e-email').focus(); }
+    if (e.target.id === 'h-salir') { await N.salir(); await refrescar(); }
+  });
+  $('e-enviar').addEventListener('click', entrar);
+  $('e-email').addEventListener('keydown', e => { if (e.key === 'Enter') entrar(); });
+  $('v-claves').addEventListener('toggle', () => { if ($('v-claves').open) pintarClaves(); });
+  $('k-caja').addEventListener('click', async e => {
+    if (e.target.id === 'k-crear') crearClave();
+    if (e.target.id === 'k-copiar') { await navigator.clipboard.writeText($('k-valor').value).catch(() => {}); e.target.textContent = 'Copiada'; }
+    if (e.target.classList.contains('x')) {
+      try { await N.borrarClave(e.target.closest('li').dataset.id); await pintarClaves(); } catch (err) { $('k-caja').insertAdjacentHTML('afterbegin', `<p class="err">${esc(err.message)}</p>`); }
+    }
   });
   document.querySelectorAll('dialog [data-cerrar]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
   document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
   // Si se queda la página abierta y cambia el día, el cuadro vuelve a cero.
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && ALIMENTOS) pintarCuadro(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && ALIMENTOS) refrescar(); });
 
-  pintarCuadro();
-  cargarDatos();
+  async function iniciar() {
+    pintarCuadro();
+    if (N && N.disponible) {
+      try { await N.iniciar(); } catch (e) { errorNube = 'No se pudo conectar con Supabase.'; }
+      N.alCambiar(async u => {
+        if (u) { $('dlg-entrar').close(); try { await subirLocal(); } catch (e) { errorNube = `No se pudieron subir las comidas de este navegador (${e.message}).`; } }
+        await refrescar();
+      });
+      if (enNube()) { try { await subirLocal(); } catch (e) { /* se reintenta en el próximo inicio */ } }
+    }
+    await cargarDatos();
+    await refrescar();
+  }
+  iniciar();
 })();
