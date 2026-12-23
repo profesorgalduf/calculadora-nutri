@@ -63,3 +63,33 @@ test('las comidas de ejemplo dan valores razonables con la base de datos real', 
   assert.ok(r.total.kcal > 450 && r.total.kcal < 650, `${r.total.kcal} kcal`);
   assert.ok(r.total.proteina_g > 45, `${r.total.proteina_g} g de proteína`);
 });
+
+test('momento del día según la hora', () => {
+  assert.equal(C.momentoPorHora(8), 'desayuno');
+  assert.equal(C.momentoPorHora(14), 'comida');
+  assert.equal(C.momentoPorHora(18), 'merienda');
+  assert.equal(C.momentoPorHora(21.5), 'cena');
+});
+
+test('fecha local y poda del historial', () => {
+  assert.equal(C.fechaLocal(new Date(2026, 0, 5)), '2026-01-05');
+  const h = { '2026-10-01': [], '2026-12-01': [1], '2026-12-23': [2] };
+  assert.deepEqual(Object.keys(C.podarHistorial(h, '2026-12-23', 60)), ['2026-12-01', '2026-12-23']);
+});
+
+test('resumen del día suma las entradas y no se rompe con un alimento borrado', () => {
+  const r = C.resumenDia([
+    { id: '1', nombre: 'a', ingredientes: [{ alimento: 'arroz', g: 200 }] },
+    { id: '2', nombre: 'b', ingredientes: [{ alimento: 'pollo', g: 100 }] },
+    { id: '3', nombre: 'c', ingredientes: [{ alimento: 'borrado', g: 100 }] }
+  ], ALIMENTOS);
+  near(r.total.kcal, 300 + 140);
+  assert.match(r.entradas[2].error, /borrado/);
+  assert.ok(r.incompletos.includes('vit_b12_ug'));
+});
+
+test('búsqueda de comidas guardadas', () => {
+  const cs = [{ id: 'x', nombre: 'Lentejas con verduras' }, { id: 'y', nombre: 'Pollo con arroz' }];
+  assert.deepEqual(C.buscarComidas('LENTEJAS', cs).map(c => c.id), ['x']);
+  assert.deepEqual(C.buscarComidas('', cs), []);
+});

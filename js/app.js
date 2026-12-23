@@ -70,6 +70,8 @@
     $('defwrap').style.display = objNow.k === 'def' ? '' : 'none';
     $('ratewrap').style.display = objNow.k === 'rate' ? '' : 'none';
     $('surwrap').style.display = objNow.k === 'sur' ? '' : 'none';
+    window.CalcResultado = R;
+    document.dispatchEvent(new CustomEvent('calc:resultado', { detail: R }));
     if (!R) {
       $('r-k').textContent = '—';
       $('r-chain').textContent = 'Introduce peso, altura y edad.';

@@ -24,6 +24,7 @@ css/styles.css    estilos
 js/calc.js        lógica de cálculo pura (navegador y Node)
 js/app.js         interfaz: lee el formulario y pinta resultados
 js/comidas.js     suma nutrientes de una comida (lógica pura, navegador y Node)
+js/hoy.js         cuadro «Calorías de hoy» y sus diálogos
 data/             base de datos de alimentos y comidas (JSON)
 tools/            scripts para importar datos
 tests/            tests unitarios (node:test) y de navegador (Playwright)
@@ -32,6 +33,14 @@ tests/            tests unitarios (node:test) y de navegador (Playwright)
 ## Base de datos de comidas
 
 Segunda parte (en construcción): calcular calorías, macros y micronutrientes de las comidas.
+
+Debajo de las calorías objetivo está el cuadro **Calorías de hoy**, con dos botones:
+
+- **Añadir comida**: busca comidas guardadas o alimentos sueltos, ajusta gramos o raciones y lo guarda en el día.
+- **Ver comida de hoy**: totales frente al objetivo de la calculadora, lista de comidas (se pueden borrar) y micronutrientes.
+
+Por ahora lo comido se guarda en el navegador (`localStorage`, clave `comidas-dia-v1`). La página lee `data/*.json`
+con `fetch`, así que hay que abrirla servida (GitHub Pages o `npx serve .`), no como archivo suelto.
 
 - `data/alimentos.json`: alimentos con sus valores **por 100 g**, raciones caseras, fuente y fiabilidad.
 - `data/comidas.json`: comidas habituales como lista de ingredientes (`{ "alimento": id, "g": 150 }` o `{ "alimento": id, "racion": "cucharada", "cantidad": 1 }`). Los totales no se guardan, se calculan.

@@ -106,6 +106,16 @@
     <div class="k" id="r-k">—</div>
     <div class="chain" id="r-chain"></div>
   </div>
+  <div class="hoy" id="hoy">
+    <div class="lb">Calorías de hoy</div>
+    <div class="k" id="h-k">— <small>kcal</small></div>
+    <div class="hbar"><i id="h-bar"></i></div>
+    <div class="chain"><span id="h-sub">Cargando alimentos…</span><span id="h-mac"></span></div>
+    <div class="hbtn">
+      <button type="button" class="btn y" id="h-add" disabled>+ Añadir comida</button>
+      <button type="button" class="btn" id="h-ver" disabled>Ver comida de hoy</button>
+    </div>
+  </div>
   <div class="scale">
     <h3>Tu factor de actividad</h3>
     <div class="trk" id="trk"><div class="band" style="left:15.38%;width:76.92%"></div></div>
@@ -165,7 +175,31 @@
 <footer><div class="w">Estimación orientativa, no un plan médico. Incluso la mejor ecuación falla más de un 10 % en una de cada cinco personas. Úsala como punto de partida, ajusta según cómo evolucione tu peso en 2-3 semanas y, si tienes alguna condición de salud, consulta con un dietista-nutricionista.</div></footer>
 <div class="mbar" id="mbar"></div>
 
+<dialog id="dlg-add" aria-labelledby="a-tit">
+  <div class="dh"><h2 id="a-tit">Añadir comida</h2><button type="button" class="x" data-cerrar aria-label="Cerrar">×</button></div>
+  <div class="f2">
+    <label class="t" for="a-momento">Momento
+      <select id="a-momento"><option value="desayuno">Desayuno</option><option value="media mañana">Media mañana</option><option value="comida">Comida</option><option value="merienda">Merienda</option><option value="cena">Cena</option><option value="entreno">Entreno</option><option value="otro">Otro</option></select>
+    </label>
+    <label class="t" for="a-nombre">Nombre (opcional)<input type="text" id="a-nombre" placeholder="p. ej. Comida post-WOD" maxlength="80"></label>
+  </div>
+  <label class="t" for="a-buscar" style="margin-top:12px">Busca una comida guardada o un alimento
+    <input type="search" id="a-buscar" placeholder="pollo, arroz, lentejas…" autocomplete="off">
+  </label>
+  <ul class="sres" id="a-res"></ul>
+  <ul class="lins" id="a-lineas"></ul>
+  <p class="atot" id="a-total"></p>
+  <div class="dacc"><button type="button" class="btn" data-cerrar>Cancelar</button><button type="button" class="btn y" id="a-guardar" disabled>Guardar en hoy</button></div>
+</dialog>
+
+<dialog id="dlg-ver" aria-labelledby="v-tit">
+  <div class="dh"><div><h2 id="v-tit">Comida de hoy</h2><div class="mute" id="v-fecha"></div></div><button type="button" class="x" data-cerrar aria-label="Cerrar">×</button></div>
+  <div id="v-cuerpo"></div>
+</dialog>
+
 <script src="js/calc.js"></script>
+<script src="js/comidas.js"></script>
 <script src="js/app.js"></script>
+<script src="js/hoy.js"></script>
 </body>
 </html>

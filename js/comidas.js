@@ -114,5 +114,55 @@
     return c.ingredientes.map(i => (typeof i.g === 'number' ? { ...i, g: i.g * factor } : { ...i, cantidad: (i.cantidad ?? 1) * factor }));
   }
 
-  return { NUTRIENTES, normalizar, buscar, gramos, calcular, repartoMacros, ingredientesDeComida };
+  /** Busca comidas guardadas por nombre, sin distinguir tildes ni mayúsculas. */
+  function buscarComidas(texto, comidas) {
+    const q = normalizar(texto);
+    if (!q) return [];
+    return comidas.filter(c => normalizar(c.nombre).includes(q));
+  }
+
+  const MOMENTOS = ['desayuno', 'media mañana', 'comida', 'merienda', 'cena', 'entreno', 'otro'];
+
+  /** Momento del día que toca según la hora (0-23). */
+  function momentoPorHora(h) {
+    if (h < 11) return 'desayuno';
+    if (h < 13) return 'media mañana';
+    if (h < 16) return 'comida';
+    if (h < 19.5) return 'merienda';
+    return 'cena';
+  }
+
+  /** Fecha local en formato AAAA-MM-DD, que es la clave de cada día en el historial. */
+  const fechaLocal = (d = new Date()) =>
+    `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+  /**
+   * Resumen de un día: cada entrada { nombre, momento, ingredientes: [{ alimento, g }] } con sus totales,
+   * y el total del día. Las entradas cuyo alimento ya no existe se marcan con error en vez de romper el día.
+   */
+  function resumenDia(entradas, alimentos) {
+    const total = Object.fromEntries(Object.keys(NUTRIENTES).map(k => [k, 0]));
+    const incompletos = new Set();
+    const lista = entradas.map(e => {
+      try {
+        const r = calcular(e.ingredientes, alimentos);
+        for (const k of Object.keys(total)) total[k] += r.total[k];
+        r.incompletos.forEach(k => incompletos.add(k));
+        return { ...e, total: r.total, gramos: r.gramos, lineas: r.lineas };
+      } catch (err) {
+        return { ...e, error: err.message };
+      }
+    });
+    return { entradas: lista, total, incompletos: [...incompletos] };
+  }
+
+  /** Quita del historial los días anteriores a "dias" días antes de "hoy" (AAAA-MM-DD). */
+  function podarHistorial(historial, hoy, dias = 60) {
+    const [y, m, d] = hoy.split('-').map(Number);
+    const limite = fechaLocal(new Date(y, m - 1, d - dias));
+    return Object.fromEntries(Object.entries(historial).filter(([f]) => f >= limite));
+  }
+
+  return { NUTRIENTES, MOMENTOS, normalizar, buscar, buscarComidas, gramos, calcular, repartoMacros,
+    ingredientesDeComida, momentoPorHora, fechaLocal, resumenDia, podarHistorial };
 });
