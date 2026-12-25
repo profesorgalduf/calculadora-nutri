@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "comidas": [
+    {
+      "id": "pollo-arroz-brocoli",
+      "nombre": "Pollo a la plancha con arroz y brócoli",
+      "momento": "comida",
+      "ingredientes": [
+        { "alimento": "pechuga-pollo-plancha", "g": 150 },
+        { "alimento": "arroz-blanco-cocido", "g": 180 },
+        { "alimento": "brocoli-cocido", "g": 150 },
+        { "alimento": "aceite-oliva", "racion": "cucharada", "cantidad": 1 }
+      ]
+    },
+    {
+      "id": "desayuno-avena-platano",
+      "nombre": "Avena con leche, plátano y nueces",
+      "momento": "desayuno",
+      "ingredientes": [
+        { "alimento": "copos-avena", "g": 50 },
+        { "alimento": "leche-semidesnatada", "racion": "vaso", "cantidad": 1 },
+        { "alimento": "platano", "racion": "unidad sin piel", "cantidad": 1 },
+        { "alimento": "nueces", "g": 15 }
+      ]
+    },
+    {
+      "id": "tostada-tomate-jamon",
+      "nombre": "Tostada con tomate, aceite y jamón",
+      "momento": "desayuno",
+      "ingredientes": [
+        { "alimento": "pan-blanco", "g": 80 },
+        { "alimento": "tomate", "g": 50 },
+        { "alimento": "aceite-oliva", "racion": "cucharadita", "cantidad": 1 },
+        { "alimento": "jamon-serrano", "racion": "loncha", "cantidad": 3 }
+      ]
+    },
+    {
+      "id": "lentejas-con-verduras",
+      "nombre": "Lentejas con verduras",
+      "momento": "comida",
+      "ingredientes": [
+        { "alimento": "lentejas-cocidas", "g": 250 },
+        { "alimento": "zanahoria", "g": 50 },
+        { "alimento": "cebolla", "g": 40 },
+        { "alimento": "pimiento", "g": 40 },
+        { "alimento": "aceite-oliva", "racion": "cucharada", "cantidad": 1 }
+      ]
+    }
+  ]
+}

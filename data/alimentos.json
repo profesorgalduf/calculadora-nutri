@@ -1,0 +1,5542 @@
+{
+  "version": 1,
+  "fuentes": {
+    "ciqual": {
+      "nombre": "Ciqual 2025 (ANSES)",
+      "url": "https://doi.org/10.5281/zenodo.17550133",
+      "licencia": "CC BY 4.0"
+    }
+  },
+  "alimentos": [
+    {
+      "id": "arroz-blanco-cocido",
+      "nombre": "Arroz blanco cocido",
+      "alias": [
+        "arroz",
+        "arroz hervido"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 155,
+        "proteina_g": 3.15,
+        "hidratos_g": 33.2,
+        "azucares_g": 0,
+        "fibra_g": 1.4,
+        "grasa_g": 0.7,
+        "grasa_sat_g": 0.17,
+        "grasa_mono_g": 0.12,
+        "grasa_poli_g": 0.15,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.045,
+        "agua_g": 61.4,
+        "calcio_mg": 6.3,
+        "hierro_mg": 0,
+        "magnesio_mg": 9.03,
+        "fosforo_mg": 36.7,
+        "potasio_mg": 21.9,
+        "sodio_mg": 18.0,
+        "zinc_mg": 0,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 1.25,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.37,
+        "vit_b6_mg": 0,
+        "vit_b12_ug": 0.032
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 180
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "9104",
+        "nombre_original": "Rice, white, cooked, no added salt",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "arroz-integral-cocido",
+      "nombre": "Arroz integral cocido",
+      "alias": [
+        "arroz integral"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 187,
+        "proteina_g": 3.87,
+        "hidratos_g": 37.6,
+        "azucares_g": 0.13,
+        "fibra_g": 2.1,
+        "grasa_g": 1.8,
+        "grasa_sat_g": 0.43,
+        "grasa_mono_g": 0.5,
+        "grasa_poli_g": 0.47,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.035,
+        "agua_g": 54.0,
+        "calcio_mg": 28.6,
+        "hierro_mg": 0.44,
+        "magnesio_mg": 57.8,
+        "fosforo_mg": 138,
+        "potasio_mg": 70.5,
+        "sodio_mg": 14.0,
+        "zinc_mg": 0.9,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 1.25,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.57,
+        "vit_b6_mg": 0,
+        "vit_b12_ug": 0.094
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 180
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "9103",
+        "nombre_original": "Rice, wholegrain, cooked, no added salt",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "arroz-blanco-crudo",
+      "nombre": "Arroz blanco crudo",
+      "alias": [
+        "arroz en crudo"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 350,
+        "proteina_g": 7.02,
+        "hidratos_g": 77.5,
+        "azucares_g": 0.12,
+        "fibra_g": 1.53,
+        "grasa_g": 0.79,
+        "grasa_sat_g": 0.16,
+        "grasa_mono_g": 0.18,
+        "grasa_poli_g": 0.16,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.008,
+        "agua_g": 12.6,
+        "calcio_mg": 13.3,
+        "hierro_mg": 1.94,
+        "magnesio_mg": 27.7,
+        "fosforo_mg": 106,
+        "potasio_mg": 92.3,
+        "sodio_mg": 2.33,
+        "zinc_mg": 1.12,
+        "yodo_ug": 6.54,
+        "selenio_ug": 9.42,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.11,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.24,
+        "vit_b2_mg": 0.048,
+        "vit_b3_mg": 2.44,
+        "vit_b6_mg": 0.16,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "ración en crudo",
+          "g": 70
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "9100",
+        "nombre_original": "Rice, white, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pasta-cocida",
+      "nombre": "Pasta cocida",
+      "alias": [
+        "macarrones",
+        "espaguetis",
+        "pasta"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 167,
+        "proteina_g": 6.1,
+        "hidratos_g": 31.4,
+        "azucares_g": 0.87,
+        "fibra_g": 2.2,
+        "grasa_g": 1.1,
+        "grasa_sat_g": 0.2,
+        "grasa_mono_g": 0.16,
+        "grasa_poli_g": 0.48,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.048,
+        "agua_g": 58.9,
+        "calcio_mg": 18.0,
+        "hierro_mg": 0.68,
+        "magnesio_mg": 21.9,
+        "fosforo_mg": 72.5,
+        "potasio_mg": 52.1,
+        "sodio_mg": 19.0,
+        "zinc_mg": 0.51,
+        "yodo_ug": 0,
+        "selenio_ug": 4.21,
+        "vit_a_ug": 1.25,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0,
+        "folatos_ug": 5.2,
+        "vit_b12_ug": 0.014
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "9811",
+        "nombre_original": "Pasta, dry, regular, cooked, no added salt",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "copos-avena",
+      "nombre": "Copos de avena",
+      "alias": [
+        "avena",
+        "porridge"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 369,
+        "proteina_g": 10.6,
+        "hidratos_g": 57.7,
+        "azucares_g": 1.04,
+        "fibra_g": 11.2,
+        "grasa_g": 7.82,
+        "grasa_sat_g": 1.37,
+        "grasa_mono_g": 3.46,
+        "grasa_poli_g": 2.99,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.011,
+        "agua_g": 11.0,
+        "calcio_mg": 52.0,
+        "hierro_mg": 3.8,
+        "magnesio_mg": 101,
+        "fosforo_mg": 390,
+        "potasio_mg": 362,
+        "sodio_mg": 4.0,
+        "zinc_mg": 2.6,
+        "yodo_ug": 0.5,
+        "selenio_ug": 0,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.42,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.2,
+        "vit_b2_mg": 0.16,
+        "vit_b3_mg": 1.13,
+        "vit_b6_mg": 0.1,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "cucharada",
+          "g": 10
+        },
+        {
+          "nombre": "ración",
+          "g": 40
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "32140",
+        "nombre_original": "Oat flakes",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pan-blanco",
+      "nombre": "Pan blanco (barra)",
+      "alias": [
+        "pan",
+        "barra de pan"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 287,
+        "proteina_g": 8.27,
+        "hidratos_g": 58.3,
+        "azucares_g": 2.3,
+        "fibra_g": 2.7,
+        "grasa_g": 1.4,
+        "grasa_sat_g": 0.45,
+        "grasa_mono_g": 0.32,
+        "grasa_poli_g": 0.53,
+        "alcohol_g": 0,
+        "colesterol_mg": 0.075,
+        "sal_g": 1.25,
+        "agua_g": 30.0,
+        "calcio_mg": 22.0,
+        "hierro_mg": 1.2,
+        "magnesio_mg": 23.0,
+        "fosforo_mg": 110,
+        "potasio_mg": 180,
+        "sodio_mg": 500,
+        "zinc_mg": 0.73,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.32,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.17,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 2.88,
+        "vit_b6_mg": 0
+      },
+      "raciones": [
+        {
+          "nombre": "rebanada",
+          "g": 30
+        },
+        {
+          "nombre": "bocadillo",
+          "g": 100
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "7001",
+        "nombre_original": "Bread, French bread, baguette",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pan-integral",
+      "nombre": "Pan integral",
+      "alias": [
+        "pan integral"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 234,
+        "proteina_g": 8.66,
+        "hidratos_g": 41.2,
+        "azucares_g": 2.41,
+        "fibra_g": 7.3,
+        "grasa_g": 1.7,
+        "grasa_sat_g": 0.56,
+        "grasa_mono_g": 0.31,
+        "grasa_poli_g": 0.74,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 1.17,
+        "agua_g": 35.9,
+        "calcio_mg": 83.2,
+        "hierro_mg": 2.0,
+        "magnesio_mg": 54.2,
+        "fosforo_mg": 161,
+        "potasio_mg": 236,
+        "sodio_mg": 470,
+        "zinc_mg": 1.2,
+        "yodo_ug": 0,
+        "selenio_ug": 2.43,
+        "vit_a_ug": 1.25,
+        "vit_d_ug": 0.86,
+        "vit_e_mg": 0.34,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.16,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.48,
+        "vit_b6_mg": 0.12,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "rebanada",
+          "g": 30
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "7110",
+        "nombre_original": "Bread, French bread, wholemeal or integral bread (made with flour type 150)",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "quinoa-cocida",
+      "nombre": "Quinoa cocida",
+      "alias": [
+        "quinoa",
+        "quinua"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 149,
+        "proteina_g": 4.66,
+        "hidratos_g": 27.9,
+        "azucares_g": 0.87,
+        "fibra_g": 3.8,
+        "grasa_g": 1.1,
+        "grasa_sat_g": 0.14,
+        "grasa_mono_g": 0.31,
+        "grasa_poli_g": 0.56,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.015,
+        "agua_g": 61.6,
+        "calcio_mg": 23.0,
+        "hierro_mg": 1.6,
+        "magnesio_mg": 71.0,
+        "fosforo_mg": 180,
+        "potasio_mg": 220,
+        "sodio_mg": 6.0,
+        "zinc_mg": 1.2,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.21,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.88,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.14,
+        "vit_b2_mg": 0.014,
+        "vit_b3_mg": 0.2,
+        "vit_b6_mg": 0.089,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 180
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "9341",
+        "nombre_original": "Quinoa, boiled/cooked in water, no added salt",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "cuscus-cocido",
+      "nombre": "Cuscús cocido",
+      "alias": [
+        "cuscús",
+        "couscous"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 164,
+        "proteina_g": 5.81,
+        "hidratos_g": 31.0,
+        "azucares_g": 3.36,
+        "fibra_g": 2.8,
+        "grasa_g": 0.9,
+        "grasa_sat_g": 0.21,
+        "grasa_mono_g": 0.17,
+        "grasa_poli_g": 0.46,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.038,
+        "agua_g": 59.0,
+        "calcio_mg": 15.0,
+        "hierro_mg": 0.76,
+        "magnesio_mg": 25.9,
+        "fosforo_mg": 90.2,
+        "potasio_mg": 133,
+        "sodio_mg": 15.0,
+        "zinc_mg": 0.75,
+        "yodo_ug": 0,
+        "selenio_ug": 9.5,
+        "vit_a_ug": 1.25,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.09,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.2,
+        "vit_b6_mg": 0.03,
+        "folatos_ug": 3.5,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 180
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "9683",
+        "nombre_original": "Couscous grain, cooked, no added salt",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "tortita-trigo",
+      "nombre": "Tortita de trigo (wrap)",
+      "alias": [
+        "wrap",
+        "fajita"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 320,
+        "proteina_g": 8.01,
+        "hidratos_g": 53.0,
+        "azucares_g": 2.12,
+        "fibra_g": 2.89,
+        "grasa_g": 7.48,
+        "grasa_sat_g": 1.39,
+        "grasa_mono_g": 4.08,
+        "grasa_poli_g": 2.01,
+        "alcohol_g": 0,
+        "colesterol_mg": 0.79,
+        "sal_g": 1.41,
+        "agua_g": 26.0,
+        "calcio_mg": 45.0,
+        "hierro_mg": 0.76,
+        "magnesio_mg": 19.0,
+        "fosforo_mg": 360,
+        "potasio_mg": 150,
+        "sodio_mg": 650,
+        "zinc_mg": 0.57,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 10.7,
+        "vit_e_mg": 0,
+        "vit_b1_mg": 0.11,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.17,
+        "vit_b6_mg": 0.027,
+        "folatos_ug": 39.4
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 60
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "7815",
+        "nombre_original": "Wheat tortilla wrap, to be filled",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "tortitas-arroz",
+      "nombre": "Tortitas de arroz inflado",
+      "alias": [
+        "tortitas de arroz"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 381,
+        "proteina_g": 8.39,
+        "hidratos_g": 77.9,
+        "azucares_g": 0.55,
+        "fibra_g": 3.4,
+        "grasa_g": 3.0,
+        "grasa_sat_g": 0.75,
+        "grasa_mono_g": 0.94,
+        "grasa_poli_g": 1.01,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.22,
+        "agua_g": 5.8,
+        "calcio_mg": 13.2,
+        "hierro_mg": 1.2,
+        "magnesio_mg": 134,
+        "fosforo_mg": 314,
+        "potasio_mg": 297,
+        "sodio_mg": 88.0,
+        "zinc_mg": 2.1,
+        "yodo_ug": 0,
+        "selenio_ug": 5.5,
+        "vit_e_mg": 2.26,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 1.1,
+        "vit_b6_mg": 0.04,
+        "folatos_ug": 5.4
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 8
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "7352",
+        "nombre_original": "Puffed rice textured bread, whole grain",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "copos-maiz",
+      "nombre": "Copos de maíz (corn flakes)",
+      "alias": [
+        "corn flakes",
+        "cereales"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 372,
+        "proteina_g": 6.88,
+        "hidratos_g": 82.4,
+        "azucares_g": 4.12,
+        "fibra_g": 4.6,
+        "grasa_g": 0.7,
+        "grasa_sat_g": 0.31,
+        "grasa_mono_g": 0.098,
+        "grasa_poli_g": 0.29,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 1.82,
+        "agua_g": 3.4,
+        "calcio_mg": 0,
+        "hierro_mg": 0,
+        "magnesio_mg": 11.7,
+        "fosforo_mg": 48.4,
+        "potasio_mg": 99.6,
+        "sodio_mg": 728,
+        "zinc_mg": 0,
+        "yodo_ug": 0,
+        "selenio_ug": 6.0,
+        "vit_a_ug": 9.25,
+        "vit_d_ug": 0,
+        "vit_e_mg": 5.21,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0.03,
+        "vit_b3_mg": 0.41,
+        "vit_b6_mg": 0.05,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "tazón",
+          "g": 30
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "32014",
+        "nombre_original": "Corn flakes, plain, not fortified",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "muesli",
+      "nombre": "Muesli sin azúcar añadido",
+      "alias": [
+        "muesli"
+      ],
+      "grupo": "cereales",
+      "por100g": {
+        "kcal": 374,
+        "proteina_g": 10.3,
+        "hidratos_g": 59.8,
+        "azucares_g": 13.3,
+        "fibra_g": 8.9,
+        "grasa_g": 8.1,
+        "grasa_sat_g": 1.54,
+        "grasa_mono_g": 3.21,
+        "grasa_poli_g": 3.16,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.023,
+        "agua_g": 10.0,
+        "calcio_mg": 59.6,
+        "hierro_mg": 3.3,
+        "magnesio_mg": 113,
+        "fosforo_mg": 314,
+        "potasio_mg": 529,
+        "sodio_mg": 9.0,
+        "zinc_mg": 2.5,
+        "yodo_ug": 0,
+        "selenio_ug": 3.0,
+        "vit_a_ug": 9.25,
+        "vit_d_ug": 0,
+        "vit_e_mg": 2.78,
+        "vit_c_mg": 2.85,
+        "vit_b1_mg": 0.28,
+        "vit_b2_mg": 0.04,
+        "vit_b3_mg": 0.41,
+        "vit_b6_mg": 0.14,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "tazón",
+          "g": 45
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "32113",
+        "nombre_original": "Muesli, with fruits, nuts and/or seeds, no added sugars, not fortified",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "patata-cocida",
+      "nombre": "Patata cocida",
+      "alias": [
+        "patata",
+        "patata hervida"
+      ],
+      "grupo": "tuberculos",
+      "por100g": {
+        "kcal": 81.0,
+        "proteina_g": 1.8,
+        "hidratos_g": 16.8,
+        "azucares_g": 0.86,
+        "fibra_g": 1.8,
+        "grasa_g": 0.34,
+        "grasa_sat_g": 0.094,
+        "grasa_mono_g": 0.002,
+        "grasa_poli_g": 0.043,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.051,
+        "agua_g": 78.3,
+        "calcio_mg": 5.83,
+        "hierro_mg": 0.27,
+        "magnesio_mg": 17.3,
+        "fosforo_mg": 37.2,
+        "potasio_mg": 363,
+        "sodio_mg": 20.6,
+        "zinc_mg": 0.15,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.17,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.01,
+        "vit_c_mg": 2.92,
+        "vit_b1_mg": 0.079,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 1.73,
+        "vit_b6_mg": 0.34,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad mediana",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "4003",
+        "nombre_original": "Potato, boiled/cooked in water",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "patata-asada",
+      "nombre": "Patata asada",
+      "alias": [
+        "patata al horno"
+      ],
+      "grupo": "tuberculos",
+      "por100g": {
+        "kcal": 91.9,
+        "proteina_g": 1.96,
+        "hidratos_g": 20.1,
+        "azucares_g": 1.7,
+        "fibra_g": 1.5,
+        "grasa_g": 0.1,
+        "grasa_sat_g": 0.026,
+        "grasa_mono_g": 0.002,
+        "grasa_poli_g": 0.043,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.004,
+        "agua_g": 75.4,
+        "calcio_mg": 9.48,
+        "hierro_mg": 0.35,
+        "magnesio_mg": 21.7,
+        "fosforo_mg": 50.0,
+        "potasio_mg": 391,
+        "sodio_mg": 1.43,
+        "zinc_mg": 0.24,
+        "yodo_ug": 3.0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.04,
+        "vit_c_mg": 12.8,
+        "vit_b1_mg": 0.11,
+        "vit_b2_mg": 0.021,
+        "vit_b3_mg": 1.4,
+        "vit_b6_mg": 0.3,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad mediana",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "4002",
+        "nombre_original": "Potato, peeled, roasted/baked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "boniato-cocido",
+      "nombre": "Boniato cocido",
+      "alias": [
+        "batata",
+        "boniato"
+      ],
+      "grupo": "tuberculos",
+      "por100g": {
+        "kcal": 79.1,
+        "proteina_g": 1.69,
+        "hidratos_g": 16.3,
+        "azucares_g": 6.11,
+        "fibra_g": 2.9,
+        "grasa_g": 0.15,
+        "grasa_sat_g": 0.042,
+        "grasa_mono_g": 0.002,
+        "grasa_poli_g": 0.077,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.079,
+        "agua_g": 78.0,
+        "calcio_mg": 32.5,
+        "hierro_mg": 0.71,
+        "magnesio_mg": 22.5,
+        "fosforo_mg": 43.0,
+        "potasio_mg": 353,
+        "sodio_mg": 31.5,
+        "zinc_mg": 0.26,
+        "yodo_ug": 3.0,
+        "vit_a_ug": 873,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.83,
+        "vit_c_mg": 16.2,
+        "vit_b1_mg": 0.082,
+        "vit_b2_mg": 0.077,
+        "vit_b3_mg": 1.01,
+        "vit_b6_mg": 0.23,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad mediana",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "4102",
+        "nombre_original": "Sweet potato, cooked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "lentejas-cocidas",
+      "nombre": "Lentejas cocidas",
+      "alias": [
+        "lentejas"
+      ],
+      "grupo": "legumbres",
+      "por100g": {
+        "kcal": 125,
+        "proteina_g": 10.1,
+        "hidratos_g": 16.2,
+        "azucares_g": 0.2,
+        "fibra_g": 8.45,
+        "grasa_g": 0.57,
+        "grasa_sat_g": 0.092,
+        "grasa_mono_g": 0.13,
+        "grasa_poli_g": 0.18,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.015,
+        "agua_g": 64.8,
+        "calcio_mg": 39.3,
+        "hierro_mg": 2.45,
+        "magnesio_mg": 33.9,
+        "fosforo_mg": 159,
+        "potasio_mg": 215,
+        "sodio_mg": 5.76,
+        "zinc_mg": 1.25,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 1.39,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.53,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.094,
+        "vit_b2_mg": 0.022,
+        "vit_b3_mg": 0.52,
+        "vit_b6_mg": 0.11
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20360",
+        "nombre_original": "Lentil, boiled/cooked in water (average)",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "garbanzos-cocidos",
+      "nombre": "Garbanzos cocidos",
+      "alias": [
+        "garbanzos"
+      ],
+      "grupo": "legumbres",
+      "por100g": {
+        "kcal": 148,
+        "proteina_g": 8.31,
+        "hidratos_g": 17.7,
+        "azucares_g": 0.3,
+        "fibra_g": 8.2,
+        "grasa_g": 3.0,
+        "grasa_sat_g": 0.46,
+        "grasa_mono_g": 0.82,
+        "grasa_poli_g": 1.59,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.027,
+        "agua_g": 62.0,
+        "calcio_mg": 72.0,
+        "hierro_mg": 1.3,
+        "magnesio_mg": 44.0,
+        "fosforo_mg": 140,
+        "potasio_mg": 170,
+        "sodio_mg": 10.9,
+        "zinc_mg": 1.1,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 1.08,
+        "vit_d_ug": 0,
+        "vit_e_mg": 1.22,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.06,
+        "vit_b2_mg": 0.027,
+        "vit_b3_mg": 0.21,
+        "vit_b6_mg": 0.09
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20507",
+        "nombre_original": "Chick pea, boiled/cooked in water",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "garbanzos-bote",
+      "nombre": "Garbanzos de bote, escurridos",
+      "alias": [
+        "garbanzos en conserva"
+      ],
+      "grupo": "legumbres",
+      "por100g": {
+        "kcal": 122,
+        "proteina_g": 6.74,
+        "hidratos_g": 15.0,
+        "azucares_g": 0.5,
+        "fibra_g": 5.45,
+        "grasa_g": 2.68,
+        "grasa_sat_g": 0.3,
+        "grasa_mono_g": 0.47,
+        "grasa_poli_g": 0.92,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.54,
+        "agua_g": 72.1,
+        "calcio_mg": 41.2,
+        "hierro_mg": 1.15,
+        "magnesio_mg": 27.5,
+        "fosforo_mg": 82.5,
+        "potasio_mg": 135,
+        "sodio_mg": 216,
+        "zinc_mg": 0.93,
+        "selenio_ug": 23.3,
+        "vit_a_ug": 0.96,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.29,
+        "vit_c_mg": 0.1,
+        "vit_b1_mg": 0.03,
+        "vit_b2_mg": 0.015,
+        "vit_b3_mg": 0.14,
+        "vit_b6_mg": 0.29,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "bote escurrido",
+          "g": 250
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20532",
+        "nombre_original": "Chick pea, canned, drained",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "alubias-blancas-cocidas",
+      "nombre": "Alubias blancas cocidas",
+      "alias": [
+        "alubias",
+        "judías blancas"
+      ],
+      "grupo": "legumbres",
+      "por100g": {
+        "kcal": 112,
+        "proteina_g": 6.75,
+        "hidratos_g": 12.0,
+        "azucares_g": 0.3,
+        "fibra_g": 13.8,
+        "grasa_g": 1.1,
+        "grasa_sat_g": 0.25,
+        "grasa_mono_g": 0.15,
+        "grasa_poli_g": 0.61,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.023,
+        "agua_g": 66.9,
+        "calcio_mg": 120,
+        "hierro_mg": 1.7,
+        "magnesio_mg": 33.0,
+        "fosforo_mg": 110,
+        "potasio_mg": 260,
+        "sodio_mg": 9.3,
+        "zinc_mg": 0.67,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.46,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.03,
+        "vit_b2_mg": 0.017,
+        "vit_b3_mg": 0.32,
+        "vit_b6_mg": 0.039,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20502",
+        "nombre_original": "Haricot bean, boiled/cooked in water",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "alubias-rojas-cocidas",
+      "nombre": "Alubias rojas cocidas",
+      "alias": [
+        "alubias rojas",
+        "judías pintas"
+      ],
+      "grupo": "legumbres",
+      "por100g": {
+        "kcal": 116,
+        "proteina_g": 9.63,
+        "hidratos_g": 12.3,
+        "azucares_g": 0.5,
+        "fibra_g": 11.6,
+        "grasa_g": 0.6,
+        "grasa_sat_g": 0.19,
+        "grasa_mono_g": 0.16,
+        "grasa_poli_g": 0.24,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.021,
+        "agua_g": 65.0,
+        "calcio_mg": 55.0,
+        "hierro_mg": 2.3,
+        "magnesio_mg": 39.0,
+        "fosforo_mg": 150,
+        "potasio_mg": 300,
+        "sodio_mg": 8.4,
+        "zinc_mg": 0.94,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.21,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.12,
+        "vit_b2_mg": 0.022,
+        "vit_b3_mg": 0.25,
+        "vit_b6_mg": 0.067,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20503",
+        "nombre_original": "Red kidney bean, boiled/cooked in water",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "hummus",
+      "nombre": "Hummus envasado",
+      "alias": [
+        "humus"
+      ],
+      "grupo": "legumbres",
+      "por100g": {
+        "kcal": 258,
+        "proteina_g": 8.06,
+        "hidratos_g": 9.0,
+        "azucares_g": 1.66,
+        "fibra_g": 5.18,
+        "grasa_g": 19.9,
+        "grasa_sat_g": 2.02,
+        "alcohol_g": 0,
+        "sal_g": 1.08,
+        "sodio_mg": 472
+      },
+      "raciones": [
+        {
+          "nombre": "cucharada",
+          "g": 20
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "25621",
+        "nombre_original": "Hummus, prepacked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "tofu",
+      "nombre": "Tofu",
+      "alias": [
+        "tofu"
+      ],
+      "grupo": "legumbres",
+      "por100g": {
+        "kcal": 147,
+        "proteina_g": 13.4,
+        "hidratos_g": 2.87,
+        "azucares_g": 0.57,
+        "fibra_g": 0,
+        "grasa_g": 8.5,
+        "grasa_sat_g": 1.35,
+        "grasa_mono_g": 1.91,
+        "grasa_poli_g": 4.81,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.025,
+        "agua_g": 73.8,
+        "calcio_mg": 100,
+        "hierro_mg": 2.4,
+        "magnesio_mg": 100,
+        "fosforo_mg": 210,
+        "potasio_mg": 140,
+        "sodio_mg": 10.0,
+        "zinc_mg": 1.3,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.21,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.71,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.024,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.13,
+        "vit_b6_mg": 0.028,
+        "folatos_ug": 25.1,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "ración",
+          "g": 125
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20904",
+        "nombre_original": "Tofu, plain, prepacked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pechuga-pollo-plancha",
+      "nombre": "Pechuga de pollo a la plancha",
+      "alias": [
+        "pollo",
+        "pechuga de pollo"
+      ],
+      "grupo": "carnes",
+      "por100g": {
+        "kcal": 141,
+        "proteina_g": 30.1,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 2.0,
+        "grasa_sat_g": 0.58,
+        "grasa_mono_g": 0.78,
+        "grasa_poli_g": 0.46,
+        "alcohol_g": 0,
+        "colesterol_mg": 85.9,
+        "sal_g": 0.14,
+        "agua_g": 67.5,
+        "calcio_mg": 4.7,
+        "hierro_mg": 0.39,
+        "magnesio_mg": 37.0,
+        "fosforo_mg": 270,
+        "potasio_mg": 440,
+        "sodio_mg": 56.0,
+        "zinc_mg": 0.72,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 10.5,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.11,
+        "vit_c_mg": 1.43,
+        "vit_b1_mg": 0.087,
+        "vit_b2_mg": 0.049,
+        "vit_b3_mg": 11.8,
+        "vit_b6_mg": 0.19,
+        "folatos_ug": 9.55,
+        "vit_b12_ug": 0.18
+      },
+      "raciones": [
+        {
+          "nombre": "filete",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "36018",
+        "nombre_original": "Chicken, breast, without skin, grilled/pan-fried",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "muslo-pollo-asado",
+      "nombre": "Muslo de pollo asado, sin piel",
+      "alias": [
+        "muslo de pollo"
+      ],
+      "grupo": "carnes",
+      "por100g": {
+        "kcal": 171,
+        "proteina_g": 24.8,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 8.03,
+        "grasa_sat_g": 2.2,
+        "grasa_mono_g": 3.09,
+        "grasa_poli_g": 1.75,
+        "alcohol_g": 0,
+        "colesterol_mg": 112,
+        "sal_g": 0.26,
+        "agua_g": 66.9,
+        "calcio_mg": 11.6,
+        "hierro_mg": 1.2,
+        "magnesio_mg": 22.6,
+        "fosforo_mg": 197,
+        "potasio_mg": 252,
+        "sodio_mg": 104,
+        "zinc_mg": 2.3,
+        "selenio_ug": 29.0,
+        "vit_a_ug": 11.8,
+        "vit_d_ug": 0.13,
+        "vit_e_mg": 0.2,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.084,
+        "vit_b2_mg": 0.21,
+        "vit_b3_mg": 6.03,
+        "vit_b6_mg": 0.39,
+        "folatos_ug": 5.8,
+        "vit_b12_ug": 0.36
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 100
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "36006",
+        "nombre_original": "Chicken leg, meat, roasted/baked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pavo-filete-plancha",
+      "nombre": "Filete de pavo a la plancha",
+      "alias": [
+        "pavo"
+      ],
+      "grupo": "carnes",
+      "por100g": {
+        "kcal": 124,
+        "proteina_g": 28.5,
+        "hidratos_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 1.09,
+        "grasa_sat_g": 0.51,
+        "grasa_mono_g": 0.33,
+        "grasa_poli_g": 0.26,
+        "alcohol_g": 0,
+        "colesterol_mg": 72.5,
+        "sal_g": 0.16,
+        "agua_g": 66.3,
+        "calcio_mg": 5.42,
+        "hierro_mg": 0.49,
+        "magnesio_mg": 44.4,
+        "fosforo_mg": 293,
+        "potasio_mg": 462,
+        "sodio_mg": 65.2,
+        "zinc_mg": 1.22,
+        "yodo_ug": 4.0,
+        "selenio_ug": 6.48,
+        "vit_a_ug": 1.0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.08,
+        "vit_c_mg": 0.75,
+        "vit_b1_mg": 0.049,
+        "vit_b2_mg": 0.083,
+        "vit_b3_mg": 13.5,
+        "vit_b6_mg": 0.59,
+        "vit_b12_ug": 0.61
+      },
+      "raciones": [
+        {
+          "nombre": "filete",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "36306",
+        "nombre_original": "Turkey, escalope, grilled/pan-fried",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "ternera-filete-plancha",
+      "nombre": "Filete de ternera a la plancha",
+      "alias": [
+        "ternera",
+        "filete",
+        "solomillo de ternera"
+      ],
+      "grupo": "carnes",
+      "por100g": {
+        "kcal": 182,
+        "proteina_g": 27.1,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 8.17,
+        "grasa_sat_g": 3.39,
+        "grasa_mono_g": 3.34,
+        "grasa_poli_g": 0.33,
+        "alcohol_g": 0,
+        "colesterol_mg": 60.0,
+        "sal_g": 0.14,
+        "agua_g": 64.3,
+        "calcio_mg": 20.0,
+        "hierro_mg": 2.26,
+        "magnesio_mg": 22.0,
+        "fosforo_mg": 209,
+        "potasio_mg": 336,
+        "sodio_mg": 56.0,
+        "zinc_mg": 3.95,
+        "yodo_ug": 6.0,
+        "selenio_ug": 12.9,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0.2,
+        "vit_e_mg": 0.44,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.04,
+        "vit_b2_mg": 0.13,
+        "vit_b3_mg": 5.77,
+        "vit_b6_mg": 0.48,
+        "folatos_ug": 8.0,
+        "vit_b12_ug": 1.19
+      },
+      "raciones": [
+        {
+          "nombre": "filete",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "6110",
+        "nombre_original": "Beef, sirloin steak, grilled/pan-fried",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "carne-picada-5-cocinada",
+      "nombre": "Carne picada de vacuno 5 % grasa, cocinada",
+      "alias": [
+        "carne picada",
+        "hamburguesa de ternera"
+      ],
+      "grupo": "carnes",
+      "por100g": {
+        "kcal": 155,
+        "proteina_g": 25.5,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 5.85,
+        "grasa_sat_g": 2.89,
+        "grasa_mono_g": 2.64,
+        "grasa_poli_g": 0.32,
+        "alcohol_g": 0,
+        "colesterol_mg": 88.0,
+        "sal_g": 0.16,
+        "agua_g": 68.9,
+        "calcio_mg": 7.0,
+        "hierro_mg": 2.83,
+        "magnesio_mg": 22.0,
+        "fosforo_mg": 180,
+        "potasio_mg": 347,
+        "sodio_mg": 65.0,
+        "zinc_mg": 6.43,
+        "yodo_ug": 6.1,
+        "vit_a_ug": 3.0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.12,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.042,
+        "vit_b2_mg": 0.18,
+        "vit_b3_mg": 5.94,
+        "vit_b6_mg": 0.41,
+        "folatos_ug": 7.0,
+        "vit_b12_ug": 2.47
+      },
+      "raciones": [
+        {
+          "nombre": "hamburguesa",
+          "g": 120
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "6251",
+        "nombre_original": "Beef, minced steak, 5% fat, cooked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "carne-picada-15-cocinada",
+      "nombre": "Carne picada de vacuno 15 % grasa, cocinada",
+      "alias": [
+        "carne picada"
+      ],
+      "grupo": "carnes",
+      "por100g": {
+        "kcal": 239,
+        "proteina_g": 23.6,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 16.1,
+        "grasa_sat_g": 5.9,
+        "grasa_mono_g": 6.67,
+        "grasa_poli_g": 0.48,
+        "alcohol_g": 0,
+        "colesterol_mg": 76.3,
+        "sal_g": 0.21,
+        "agua_g": 59.1,
+        "calcio_mg": 15.0,
+        "hierro_mg": 2.6,
+        "magnesio_mg": 29.5,
+        "fosforo_mg": 198,
+        "potasio_mg": 318,
+        "sodio_mg": 84.3,
+        "zinc_mg": 4.9,
+        "yodo_ug": 6.1,
+        "selenio_ug": 0,
+        "vit_a_ug": 3.0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.12,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.046,
+        "vit_b2_mg": 0.18,
+        "vit_b3_mg": 5.2,
+        "vit_b6_mg": 0.29,
+        "folatos_ug": 9.0,
+        "vit_b12_ug": 2.3
+      },
+      "raciones": [
+        {
+          "nombre": "hamburguesa",
+          "g": 120
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "6255",
+        "nombre_original": "Beef, minced steak, 15% fat, cooked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "solomillo-cerdo-asado",
+      "nombre": "Solomillo de cerdo asado",
+      "alias": [
+        "solomillo de cerdo",
+        "cerdo"
+      ],
+      "grupo": "carnes",
+      "por100g": {
+        "kcal": 198,
+        "proteina_g": 28.3,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 9.39,
+        "alcohol_g": 0,
+        "colesterol_mg": 83.5,
+        "sal_g": 0.15,
+        "agua_g": 59.7,
+        "calcio_mg": 5.5,
+        "hierro_mg": 1.29,
+        "magnesio_mg": 32.5,
+        "fosforo_mg": 281,
+        "potasio_mg": 436,
+        "sodio_mg": 61.0,
+        "zinc_mg": 2.69,
+        "yodo_ug": 0,
+        "vit_a_ug": 1.0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.08,
+        "vit_c_mg": 1.0,
+        "vit_b1_mg": 0.97,
+        "vit_b2_mg": 0.39,
+        "vit_b3_mg": 8.06,
+        "vit_b6_mg": 0.4,
+        "folatos_ug": 27.1,
+        "vit_b12_ug": 0.79
+      },
+      "raciones": [
+        {
+          "nombre": "ración",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "28202",
+        "nombre_original": "Pork, tenderloin roast, cooked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "jamon-serrano",
+      "nombre": "Jamón curado",
+      "alias": [
+        "jamón serrano",
+        "jamón"
+      ],
+      "grupo": "carnes",
+      "por100g": {
+        "kcal": 239,
+        "proteina_g": 25.9,
+        "hidratos_g": 4.27,
+        "azucares_g": 0.75,
+        "fibra_g": 0,
+        "grasa_g": 13.2,
+        "grasa_sat_g": 5.09,
+        "grasa_mono_g": 6.07,
+        "grasa_poli_g": 1.57,
+        "alcohol_g": 0,
+        "colesterol_mg": 72.2,
+        "sal_g": 5.67,
+        "agua_g": 50.1,
+        "calcio_mg": 10.4,
+        "hierro_mg": 0.97,
+        "magnesio_mg": 36.2,
+        "fosforo_mg": 228,
+        "potasio_mg": 591,
+        "sodio_mg": 2250,
+        "zinc_mg": 2.37,
+        "yodo_ug": 1.2,
+        "selenio_ug": 5.66,
+        "vit_d_ug": 0.6,
+        "vit_e_mg": 0.21,
+        "vit_c_mg": 13.0,
+        "vit_b1_mg": 0.89,
+        "vit_b2_mg": 0.21,
+        "vit_b3_mg": 8.1,
+        "vit_b6_mg": 0.56,
+        "folatos_ug": 1.24,
+        "vit_b12_ug": 0.33
+      },
+      "raciones": [
+        {
+          "nombre": "loncha",
+          "g": 15
+        },
+        {
+          "nombre": "ración",
+          "g": 50
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "28800",
+        "nombre_original": "Cured ham",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "jamon-cocido",
+      "nombre": "Jamón cocido extra",
+      "alias": [
+        "jamón york",
+        "jamón dulce"
+      ],
+      "grupo": "carnes",
+      "por100g": {
+        "kcal": 113,
+        "proteina_g": 21.0,
+        "hidratos_g": 0.76,
+        "azucares_g": 0.69,
+        "fibra_g": 0,
+        "grasa_g": 2.83,
+        "grasa_sat_g": 1.1,
+        "grasa_mono_g": 1.12,
+        "grasa_poli_g": 0.34,
+        "alcohol_g": 0,
+        "colesterol_mg": 39.8,
+        "sal_g": 1.87,
+        "agua_g": 73.3,
+        "calcio_mg": 0,
+        "hierro_mg": 0.54,
+        "magnesio_mg": 22.5,
+        "fosforo_mg": 193,
+        "potasio_mg": 362,
+        "sodio_mg": 788,
+        "zinc_mg": 2.0,
+        "yodo_ug": 0,
+        "selenio_ug": 10.4,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.25,
+        "vit_c_mg": 18.1,
+        "vit_b1_mg": 0.54,
+        "vit_b2_mg": 0.2,
+        "vit_b3_mg": 5.73,
+        "vit_b6_mg": 0.3,
+        "folatos_ug": 16.0,
+        "vit_b12_ug": 0.31
+      },
+      "raciones": [
+        {
+          "nombre": "loncha",
+          "g": 20
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "28900",
+        "nombre_original": "Cooked ham, superior quality",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "salmon-plancha",
+      "nombre": "Salmón a la plancha",
+      "alias": [
+        "salmón"
+      ],
+      "grupo": "pescados",
+      "por100g": {
+        "kcal": 223,
+        "proteina_g": 25.5,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 13.5,
+        "grasa_sat_g": 2.87,
+        "grasa_mono_g": 6.18,
+        "grasa_poli_g": 4.16,
+        "alcohol_g": 0,
+        "colesterol_mg": 71.8,
+        "sal_g": 0.11,
+        "agua_g": 60.1,
+        "calcio_mg": 8.4,
+        "hierro_mg": 0.43,
+        "magnesio_mg": 31.7,
+        "fosforo_mg": 263,
+        "potasio_mg": 414,
+        "sodio_mg": 44.2,
+        "zinc_mg": 0.48,
+        "yodo_ug": 13.5,
+        "selenio_ug": 11.0,
+        "vit_e_mg": 3.52,
+        "vit_b1_mg": 0.23,
+        "vit_b2_mg": 0.086,
+        "vit_b3_mg": 8.15,
+        "vit_b6_mg": 0.34,
+        "folatos_ug": 18.0,
+        "vit_b12_ug": 3.4
+      },
+      "raciones": [
+        {
+          "nombre": "lomo",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "26229",
+        "nombre_original": "Salmon, grilled/pan-fried without added fat",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "salmon-ahumado",
+      "nombre": "Salmón ahumado",
+      "alias": [
+        "salmón ahumado"
+      ],
+      "grupo": "pescados",
+      "por100g": {
+        "kcal": 199,
+        "proteina_g": 22.6,
+        "hidratos_g": 1.44,
+        "azucares_g": 0.56,
+        "fibra_g": 0.0,
+        "grasa_g": 11.4,
+        "grasa_sat_g": 2.39,
+        "alcohol_g": 0,
+        "sal_g": 2.89
+      },
+      "raciones": [
+        {
+          "nombre": "sobre",
+          "g": 80
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "25992",
+        "nombre_original": "Salmon, smoked, with spices",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "atun-natural-lata",
+      "nombre": "Atún al natural en lata, escurrido",
+      "alias": [
+        "atún al natural",
+        "atún"
+      ],
+      "grupo": "pescados",
+      "por100g": {
+        "kcal": 143,
+        "proteina_g": 26.8,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 3.94,
+        "grasa_sat_g": 1.01,
+        "grasa_mono_g": 0.92,
+        "grasa_poli_g": 1.35,
+        "alcohol_g": 0,
+        "colesterol_mg": 50.0,
+        "sal_g": 0.74,
+        "agua_g": 68.0,
+        "calcio_mg": 6.26,
+        "hierro_mg": 0.76,
+        "magnesio_mg": 24.0,
+        "fosforo_mg": 155,
+        "potasio_mg": 207,
+        "sodio_mg": 251,
+        "zinc_mg": 0.45,
+        "yodo_ug": 16.0,
+        "selenio_ug": 305,
+        "vit_a_ug": 6.5,
+        "vit_d_ug": 5.08,
+        "vit_e_mg": 0.88,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.03,
+        "vit_b2_mg": 0.053,
+        "vit_b3_mg": 13.6,
+        "vit_b6_mg": 0.44,
+        "folatos_ug": 16.3,
+        "vit_b12_ug": 2.53
+      },
+      "raciones": [
+        {
+          "nombre": "lata pequeña",
+          "g": 52
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "26039",
+        "nombre_original": "Tuna, canned in brine, drained",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "atun-aceite-lata",
+      "nombre": "Atún en aceite en lata, escurrido",
+      "alias": [
+        "atún en aceite"
+      ],
+      "grupo": "pescados",
+      "por100g": {
+        "kcal": 227,
+        "proteina_g": 23.4,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 14.8,
+        "grasa_sat_g": 1.62,
+        "grasa_mono_g": 4.55,
+        "grasa_poli_g": 7.93,
+        "alcohol_g": 0,
+        "colesterol_mg": 38.0,
+        "sal_g": 0.85,
+        "agua_g": 60.9,
+        "calcio_mg": 11.0,
+        "hierro_mg": 1.0,
+        "magnesio_mg": 27.0,
+        "fosforo_mg": 160,
+        "potasio_mg": 210,
+        "sodio_mg": 339,
+        "zinc_mg": 0.71,
+        "yodo_ug": 0,
+        "selenio_ug": 100,
+        "vit_d_ug": 1.21,
+        "vit_e_mg": 8.68,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0.027,
+        "vit_b3_mg": 12.2,
+        "vit_b6_mg": 0.11,
+        "folatos_ug": 6.71,
+        "vit_b12_ug": 4.46
+      },
+      "raciones": [
+        {
+          "nombre": "lata pequeña",
+          "g": 52
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "26245",
+        "nombre_original": "Tuna, flaked, in sunflower oil, canned, drained",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "bacalao-cocinado",
+      "nombre": "Bacalao cocinado",
+      "alias": [
+        "bacalao",
+        "pescado blanco"
+      ],
+      "grupo": "pescados",
+      "por100g": {
+        "kcal": 100,
+        "proteina_g": 23.3,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 0.76,
+        "grasa_sat_g": 0.17,
+        "grasa_mono_g": 0.11,
+        "grasa_poli_g": 0.3,
+        "alcohol_g": 0,
+        "colesterol_mg": 51.2,
+        "sal_g": 0.2,
+        "agua_g": 74.8,
+        "calcio_mg": 14.4,
+        "hierro_mg": 0.2,
+        "magnesio_mg": 25.4,
+        "fosforo_mg": 200,
+        "potasio_mg": 327,
+        "sodio_mg": 78.4,
+        "zinc_mg": 0.5,
+        "yodo_ug": 121,
+        "selenio_ug": 25.6,
+        "vit_a_ug": 5.16,
+        "vit_d_ug": 0.63,
+        "vit_e_mg": 0.6,
+        "vit_c_mg": 0.53,
+        "vit_b1_mg": 0.043,
+        "vit_b2_mg": 0.053,
+        "vit_b3_mg": 2.0,
+        "vit_b6_mg": 0.21,
+        "folatos_ug": 11.4,
+        "vit_b12_ug": 1.75
+      },
+      "raciones": [
+        {
+          "nombre": "lomo",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "25997",
+        "nombre_original": "Cod, cooked (average)",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "merluza-cruda",
+      "nombre": "Merluza (filete congelado, en crudo)",
+      "alias": [
+        "merluza"
+      ],
+      "grupo": "pescados",
+      "por100g": {
+        "kcal": 88.8,
+        "proteina_g": 15.1,
+        "hidratos_g": 1.7,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 2.4,
+        "grasa_sat_g": 0.6,
+        "alcohol_g": 0,
+        "sal_g": 0.53,
+        "agua_g": 80.1,
+        "calcio_mg": 12.5,
+        "hierro_mg": 0.16,
+        "magnesio_mg": 36.8,
+        "fosforo_mg": 39.2,
+        "potasio_mg": 57.9,
+        "sodio_mg": 262,
+        "zinc_mg": 0.13,
+        "yodo_ug": 20.3,
+        "selenio_ug": 32.7
+      },
+      "raciones": [
+        {
+          "nombre": "filete",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "26048",
+        "nombre_original": "Hake, fillet, frozen, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "sardinas-aceite-lata",
+      "nombre": "Sardinas en aceite de oliva, escurridas",
+      "alias": [
+        "sardinas en lata",
+        "sardinillas"
+      ],
+      "grupo": "pescados",
+      "por100g": {
+        "kcal": 224,
+        "proteina_g": 23.3,
+        "hidratos_g": 0.11,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 14.5,
+        "grasa_sat_g": 3.07,
+        "grasa_mono_g": 6.33,
+        "grasa_poli_g": 2.96,
+        "alcohol_g": 0,
+        "colesterol_mg": 64.2,
+        "sal_g": 0.79,
+        "agua_g": 60.9,
+        "calcio_mg": 432,
+        "hierro_mg": 2.5,
+        "magnesio_mg": 44.0,
+        "fosforo_mg": 457,
+        "potasio_mg": 412,
+        "sodio_mg": 291,
+        "zinc_mg": 1.8,
+        "yodo_ug": 21.2,
+        "selenio_ug": 42.3,
+        "vit_a_ug": 8.0,
+        "vit_d_ug": 10.3,
+        "vit_e_mg": 2.43,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.03,
+        "vit_b2_mg": 0.16,
+        "vit_b3_mg": 6.47,
+        "vit_b6_mg": 0.22,
+        "vit_b12_ug": 20.0
+      },
+      "raciones": [
+        {
+          "nombre": "lata",
+          "g": 85
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "26040",
+        "nombre_original": "European pilchard or sardine, in olive oil, canned, drained",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "gambas-cocidas",
+      "nombre": "Gambas o langostinos cocidos",
+      "alias": [
+        "gambas",
+        "langostinos"
+      ],
+      "grupo": "pescados",
+      "por100g": {
+        "kcal": 91.3,
+        "proteina_g": 20.5,
+        "hidratos_g": 0.2,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 0.79,
+        "grasa_sat_g": 0.25,
+        "grasa_mono_g": 0.093,
+        "grasa_poli_g": 0.23,
+        "alcohol_g": 0,
+        "colesterol_mg": 162,
+        "sal_g": 1.61,
+        "agua_g": 74.9,
+        "calcio_mg": 177,
+        "hierro_mg": 2.24,
+        "magnesio_mg": 50.0,
+        "fosforo_mg": 110,
+        "potasio_mg": 253,
+        "sodio_mg": 640,
+        "zinc_mg": 0.97,
+        "yodo_ug": 26.3,
+        "selenio_ug": 28.8,
+        "vit_a_ug": 5.75,
+        "vit_d_ug": 0,
+        "vit_e_mg": 1.26,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0.05,
+        "vit_b3_mg": 1.65,
+        "vit_b6_mg": 0.15,
+        "folatos_ug": 14.6,
+        "vit_b12_ug": 1.52
+      },
+      "raciones": [
+        {
+          "nombre": "ración pelada",
+          "g": 100
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "10007",
+        "nombre_original": "Shrimp or prawn, boiled",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "mejillones-cocidos",
+      "nombre": "Mejillones cocidos",
+      "alias": [
+        "mejillones"
+      ],
+      "grupo": "pescados",
+      "por100g": {
+        "kcal": 108,
+        "proteina_g": 17.2,
+        "hidratos_g": 5.12,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 2.09,
+        "grasa_sat_g": 0.37,
+        "grasa_mono_g": 0.29,
+        "grasa_poli_g": 0.72,
+        "alcohol_g": 0,
+        "colesterol_mg": 52.1,
+        "sal_g": 0.8,
+        "agua_g": 74.1,
+        "calcio_mg": 59.4,
+        "hierro_mg": 3.99,
+        "magnesio_mg": 66.6,
+        "fosforo_mg": 179,
+        "potasio_mg": 166,
+        "sodio_mg": 322,
+        "zinc_mg": 2.85,
+        "yodo_ug": 106,
+        "selenio_ug": 55.7,
+        "vit_d_ug": 0,
+        "vit_e_mg": 2.68,
+        "vit_c_mg": 5.87,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0.29,
+        "vit_b3_mg": 1.16,
+        "vit_b6_mg": 0.044,
+        "folatos_ug": 48.0,
+        "vit_b12_ug": 17.6
+      },
+      "raciones": [
+        {
+          "nombre": "ración sin concha",
+          "g": 100
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "10013",
+        "nombre_original": "Mussel, boiled/cooked in water",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "huevo-crudo",
+      "nombre": "Huevo entero",
+      "alias": [
+        "huevo",
+        "huevos"
+      ],
+      "grupo": "huevos",
+      "por100g": {
+        "kcal": 140,
+        "proteina_g": 12.8,
+        "hidratos_g": 0.06,
+        "azucares_g": 0.06,
+        "fibra_g": 0,
+        "grasa_g": 9.83,
+        "grasa_sat_g": 2.64,
+        "grasa_mono_g": 3.66,
+        "grasa_poli_g": 1.65,
+        "alcohol_g": 0,
+        "colesterol_mg": 372,
+        "sal_g": 0.31,
+        "agua_g": 76.3,
+        "calcio_mg": 76.8,
+        "hierro_mg": 1.75,
+        "magnesio_mg": 11.0,
+        "fosforo_mg": 198,
+        "potasio_mg": 138,
+        "sodio_mg": 124,
+        "zinc_mg": 1.01,
+        "yodo_ug": 35.3,
+        "selenio_ug": 0,
+        "vit_a_ug": 160,
+        "vit_d_ug": 2.0,
+        "vit_e_mg": 1.05,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.04,
+        "vit_b2_mg": 0.46,
+        "vit_b3_mg": 0.075,
+        "vit_b6_mg": 0.17,
+        "folatos_ug": 47.0,
+        "vit_b12_ug": 0.89
+      },
+      "raciones": [
+        {
+          "nombre": "unidad M sin cáscara",
+          "g": 55
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "22000",
+        "nombre_original": "Egg, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "huevo-cocido",
+      "nombre": "Huevo cocido",
+      "alias": [
+        "huevo duro"
+      ],
+      "grupo": "huevos",
+      "por100g": {
+        "kcal": 134,
+        "proteina_g": 13.5,
+        "hidratos_g": 0.52,
+        "azucares_g": 0.52,
+        "fibra_g": 0,
+        "grasa_g": 8.62,
+        "grasa_sat_g": 3.22,
+        "grasa_mono_g": 4.01,
+        "grasa_poli_g": 1.39,
+        "alcohol_g": 0,
+        "colesterol_mg": 355,
+        "sal_g": 0.31,
+        "agua_g": 76.5,
+        "calcio_mg": 41.0,
+        "hierro_mg": 1.72,
+        "magnesio_mg": 14.0,
+        "fosforo_mg": 172,
+        "potasio_mg": 120,
+        "sodio_mg": 123,
+        "zinc_mg": 1.27,
+        "yodo_ug": 49.7,
+        "selenio_ug": 7.01,
+        "vit_a_ug": 62.4,
+        "vit_d_ug": 1.12,
+        "vit_e_mg": 1.03,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.066,
+        "vit_b2_mg": 0.51,
+        "vit_b3_mg": 0.064,
+        "vit_b6_mg": 0.12,
+        "folatos_ug": 44.0,
+        "vit_b12_ug": 1.11
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 55
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "22010",
+        "nombre_original": "Egg, hard-boiled",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "huevo-frito-sin-aceite",
+      "nombre": "Huevo a la plancha (sin aceite)",
+      "alias": [
+        "huevo a la plancha"
+      ],
+      "grupo": "huevos",
+      "por100g": {
+        "kcal": 157,
+        "proteina_g": 14.6,
+        "hidratos_g": 1.4,
+        "azucares_g": 0.35,
+        "fibra_g": 0,
+        "grasa_g": 10.4,
+        "grasa_sat_g": 3.25,
+        "grasa_mono_g": 4.42,
+        "grasa_poli_g": 1.96,
+        "alcohol_g": 0,
+        "colesterol_mg": 495,
+        "sal_g": 0.42,
+        "agua_g": 72.6,
+        "calcio_mg": 53.1,
+        "hierro_mg": 2.0,
+        "magnesio_mg": 14.0,
+        "fosforo_mg": 204,
+        "potasio_mg": 155,
+        "sodio_mg": 167,
+        "zinc_mg": 1.4,
+        "yodo_ug": 40.0,
+        "selenio_ug": 25.9,
+        "vit_a_ug": 112,
+        "vit_d_ug": 2.3,
+        "vit_e_mg": 2.32,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.06,
+        "vit_b2_mg": 0.41,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0.08,
+        "vit_b12_ug": 1.4
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 55
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "22505",
+        "nombre_original": "Egg, fried, without added fat",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "clara-huevo",
+      "nombre": "Clara de huevo",
+      "alias": [
+        "claras",
+        "clara"
+      ],
+      "grupo": "huevos",
+      "por100g": {
+        "kcal": 48.1,
+        "proteina_g": 10.9,
+        "hidratos_g": 0.73,
+        "azucares_g": 0.71,
+        "fibra_g": 0,
+        "grasa_g": 0.17,
+        "grasa_sat_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.42,
+        "agua_g": 87.6,
+        "calcio_mg": 7.0,
+        "hierro_mg": 0.08,
+        "magnesio_mg": 11.0,
+        "fosforo_mg": 15.0,
+        "potasio_mg": 163,
+        "sodio_mg": 166,
+        "zinc_mg": 0.03,
+        "yodo_ug": 2.2,
+        "selenio_ug": 9.97,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.004,
+        "vit_b2_mg": 0.44,
+        "vit_b3_mg": 0.11,
+        "vit_b6_mg": 0.005,
+        "folatos_ug": 4.0,
+        "vit_b12_ug": 0.09
+      },
+      "raciones": [
+        {
+          "nombre": "clara de un huevo",
+          "g": 33
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "22001",
+        "nombre_original": "Egg white, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "tortilla-francesa",
+      "nombre": "Tortilla francesa casera",
+      "alias": [
+        "tortilla francesa"
+      ],
+      "grupo": "huevos",
+      "por100g": {
+        "kcal": 196,
+        "proteina_g": 13.8,
+        "hidratos_g": 0.9,
+        "azucares_g": 0.31,
+        "fibra_g": 0,
+        "grasa_g": 15.3,
+        "grasa_sat_g": 3.32,
+        "grasa_mono_g": 4.84,
+        "grasa_poli_g": 2.71,
+        "alcohol_g": 0,
+        "colesterol_mg": 385,
+        "sal_g": 0.6,
+        "agua_g": 69.0,
+        "calcio_mg": 80.2,
+        "hierro_mg": 1.8,
+        "magnesio_mg": 10.7,
+        "fosforo_mg": 167,
+        "potasio_mg": 117,
+        "sodio_mg": 240,
+        "zinc_mg": 1.02,
+        "yodo_ug": 57.7,
+        "selenio_ug": 0,
+        "vit_a_ug": 125,
+        "vit_d_ug": 0.53,
+        "vit_e_mg": 1.29,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.034,
+        "vit_b2_mg": 0.39,
+        "vit_b3_mg": 0.064,
+        "vit_b6_mg": 0.14,
+        "folatos_ug": 39.0,
+        "vit_b12_ug": 0.76
+      },
+      "raciones": [
+        {
+          "nombre": "de 2 huevos",
+          "g": 120
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "22500",
+        "nombre_original": "Omelette, plain, homemade",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "tortilla-patata",
+      "nombre": "Tortilla de patata con cebolla",
+      "alias": [
+        "tortilla de patatas",
+        "tortilla española"
+      ],
+      "grupo": "huevos",
+      "por100g": {
+        "kcal": 165,
+        "proteina_g": 5.56,
+        "hidratos_g": 11.7,
+        "azucares_g": 1.22,
+        "fibra_g": 2.7,
+        "grasa_g": 9.9,
+        "grasa_sat_g": 1.55,
+        "grasa_mono_g": 3.83,
+        "grasa_poli_g": 4.02,
+        "alcohol_g": 0,
+        "colesterol_mg": 99.2,
+        "sal_g": 1.06,
+        "agua_g": 67.8,
+        "calcio_mg": 26.0,
+        "hierro_mg": 0.64,
+        "magnesio_mg": 24.0,
+        "fosforo_mg": 90.0,
+        "potasio_mg": 450,
+        "sodio_mg": 425,
+        "zinc_mg": 0.55,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 30.1,
+        "vit_d_ug": 0,
+        "vit_e_mg": 4.46,
+        "vit_c_mg": 1.98,
+        "vit_b1_mg": 0.051,
+        "vit_b2_mg": 0.098,
+        "vit_b3_mg": 0.29,
+        "vit_b6_mg": 0.1,
+        "folatos_ug": 31.1,
+        "vit_b12_ug": 0.34
+      },
+      "raciones": [
+        {
+          "nombre": "pincho",
+          "g": 120
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "22510",
+        "nombre_original": "Spanish-style tortilla with onions (omelette with potatoes and onions), prepacked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "leche-entera",
+      "nombre": "Leche entera",
+      "alias": [
+        "leche"
+      ],
+      "grupo": "lacteos",
+      "por100g": {
+        "kcal": 63.9,
+        "proteina_g": 3.42,
+        "hidratos_g": 4.78,
+        "azucares_g": 4.29,
+        "fibra_g": 0,
+        "grasa_g": 3.49,
+        "grasa_sat_g": 2.12,
+        "grasa_mono_g": 0.71,
+        "grasa_poli_g": 0.075,
+        "alcohol_g": 0,
+        "colesterol_mg": 12.3,
+        "sal_g": 0.12,
+        "agua_g": 87.9,
+        "calcio_mg": 119,
+        "hierro_mg": 0.043,
+        "magnesio_mg": 10.6,
+        "fosforo_mg": 88.1,
+        "potasio_mg": 153,
+        "sodio_mg": 47.1,
+        "zinc_mg": 0.4,
+        "yodo_ug": 17.7,
+        "selenio_ug": 2.26,
+        "vit_a_ug": 34.6,
+        "vit_d_ug": 0.11,
+        "vit_e_mg": 0.11,
+        "vit_c_mg": 1.1,
+        "vit_b1_mg": 0.041,
+        "vit_b2_mg": 0.17,
+        "vit_b3_mg": 0.097,
+        "vit_b6_mg": 0.033,
+        "vit_b12_ug": 0.2
+      },
+      "raciones": [
+        {
+          "nombre": "vaso",
+          "g": 250
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "19016",
+        "nombre_original": "Milk, whole (average)",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "leche-semidesnatada",
+      "nombre": "Leche semidesnatada",
+      "alias": [
+        "leche semi"
+      ],
+      "grupo": "lacteos",
+      "por100g": {
+        "kcal": 47.5,
+        "proteina_g": 3.46,
+        "hidratos_g": 4.97,
+        "azucares_g": 4.91,
+        "fibra_g": 0,
+        "grasa_g": 1.55,
+        "grasa_sat_g": 0.98,
+        "grasa_mono_g": 0.3,
+        "grasa_poli_g": 0.027,
+        "alcohol_g": 0,
+        "colesterol_mg": 5.37,
+        "sal_g": 0.087,
+        "agua_g": 89.3,
+        "calcio_mg": 121,
+        "hierro_mg": 0.041,
+        "magnesio_mg": 10.7,
+        "fosforo_mg": 92.1,
+        "potasio_mg": 158,
+        "sodio_mg": 34.8,
+        "zinc_mg": 0.41,
+        "yodo_ug": 23.9,
+        "selenio_ug": 2.45,
+        "vit_a_ug": 9.88,
+        "vit_d_ug": 0.12,
+        "vit_e_mg": 0.049,
+        "vit_c_mg": 0.99,
+        "vit_b1_mg": 0.022,
+        "vit_b2_mg": 0.23,
+        "vit_b3_mg": 0.096,
+        "vit_b6_mg": 0.031,
+        "vit_b12_ug": 0.18
+      },
+      "raciones": [
+        {
+          "nombre": "vaso",
+          "g": 250
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "19033",
+        "nombre_original": "Milk, semi-skimmed (average)",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "leche-desnatada",
+      "nombre": "Leche desnatada",
+      "alias": [
+        "leche desnatada"
+      ],
+      "grupo": "lacteos",
+      "por100g": {
+        "kcal": 34.4,
+        "proteina_g": 3.6,
+        "hidratos_g": 5.01,
+        "azucares_g": 4.68,
+        "fibra_g": 0,
+        "grasa_g": 0.021,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0.02,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 2.1,
+        "sal_g": 0.085,
+        "agua_g": 90.6,
+        "calcio_mg": 119,
+        "hierro_mg": 0,
+        "magnesio_mg": 10.7,
+        "fosforo_mg": 94.2,
+        "potasio_mg": 156,
+        "sodio_mg": 34.0,
+        "zinc_mg": 0.42,
+        "yodo_ug": 19.7,
+        "selenio_ug": 2.42,
+        "vit_a_ug": 9.25,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.03,
+        "vit_b2_mg": 0.17,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0.02,
+        "vit_b12_ug": 0.18
+      },
+      "raciones": [
+        {
+          "nombre": "vaso",
+          "g": 250
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "19050",
+        "nombre_original": "Milk, skimmed, UHT",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "yogur-natural",
+      "nombre": "Yogur natural",
+      "alias": [
+        "yogur"
+      ],
+      "grupo": "lacteos",
+      "por100g": {
+        "kcal": 50.1,
+        "proteina_g": 3.83,
+        "hidratos_g": 4.26,
+        "azucares_g": 4.0,
+        "fibra_g": 0,
+        "grasa_g": 1.68,
+        "grasa_sat_g": 1.08,
+        "grasa_mono_g": 0.31,
+        "grasa_poli_g": 0.033,
+        "alcohol_g": 0,
+        "colesterol_mg": 6.4,
+        "sal_g": 0.1,
+        "agua_g": 88.4,
+        "calcio_mg": 137,
+        "hierro_mg": 0,
+        "magnesio_mg": 12.4,
+        "fosforo_mg": 104,
+        "potasio_mg": 180,
+        "sodio_mg": 40.0,
+        "zinc_mg": 0.52,
+        "yodo_ug": 38.0,
+        "selenio_ug": 2.16,
+        "vit_a_ug": 19.0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.03,
+        "vit_b2_mg": 0.22,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0.05,
+        "vit_b12_ug": 0.15
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 125
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "19593",
+        "nombre_original": "Yogurt or fermented milk, plain",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "yogur-natural-desnatado",
+      "nombre": "Yogur natural desnatado",
+      "alias": [
+        "yogur desnatado",
+        "yogur 0 %"
+      ],
+      "grupo": "lacteos",
+      "por100g": {
+        "kcal": 39.1,
+        "proteina_g": 4.16,
+        "hidratos_g": 4.89,
+        "azucares_g": 4.63,
+        "fibra_g": 0.031,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 2.5,
+        "sal_g": 0.11,
+        "agua_g": 88.9,
+        "calcio_mg": 152,
+        "hierro_mg": 0,
+        "magnesio_mg": 13.9,
+        "fosforo_mg": 114,
+        "potasio_mg": 196,
+        "sodio_mg": 43.0,
+        "zinc_mg": 0.55,
+        "yodo_ug": 29.2,
+        "selenio_ug": 3.84,
+        "vit_a_ug": 9.25,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.03,
+        "vit_b2_mg": 0.24,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0.04,
+        "vit_b12_ug": 0.16
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 125
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "19594",
+        "nombre_original": "Yogurt or fermented milk, plain, 0% fat",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "queso-batido-0",
+      "nombre": "Queso fresco batido 0 %",
+      "alias": [
+        "queso batido",
+        "quark"
+      ],
+      "grupo": "lacteos",
+      "por100g": {
+        "kcal": 48.4,
+        "proteina_g": 7.34,
+        "hidratos_g": 4.22,
+        "azucares_g": 3.29,
+        "fibra_g": 0.042,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 4.0,
+        "sal_g": 0.09,
+        "agua_g": 86.5,
+        "calcio_mg": 150,
+        "hierro_mg": 0,
+        "magnesio_mg": 12.7,
+        "fosforo_mg": 131,
+        "potasio_mg": 168,
+        "sodio_mg": 36.0,
+        "zinc_mg": 0.58,
+        "yodo_ug": 33.0,
+        "selenio_ug": 5.1,
+        "vit_a_ug": 8.25,
+        "vit_d_ug": 1.28,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.03,
+        "vit_b2_mg": 0.26,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0.04,
+        "vit_b12_ug": 0.28
+      },
+      "raciones": [
+        {
+          "nombre": "tarrina",
+          "g": 250
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "19644",
+        "nombre_original": "Quark, plain, 0% fat",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "queso-fresco-desnatado",
+      "nombre": "Queso fresco desnatado",
+      "alias": [
+        "queso fresco",
+        "queso de Burgos 0 %"
+      ],
+      "grupo": "lacteos",
+      "por100g": {
+        "kcal": 36.8,
+        "proteina_g": 4.52,
+        "hidratos_g": 4.65,
+        "azucares_g": 3.71,
+        "fibra_g": 0.083,
+        "grasa_g": 0.05,
+        "grasa_sat_g": 0.025,
+        "alcohol_g": 0,
+        "colesterol_mg": 4.91,
+        "sal_g": 0.13,
+        "agua_g": 89.9,
+        "calcio_mg": 120,
+        "fosforo_mg": 98.2,
+        "potasio_mg": 151,
+        "sodio_mg": 42.5,
+        "vit_b2_mg": 0.15,
+        "vit_b12_ug": 0.39
+      },
+      "raciones": [
+        {
+          "nombre": "tarrina",
+          "g": 60
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "19639",
+        "nombre_original": "Drained soft fresh cheese, 0% fat",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "mozzarella",
+      "nombre": "Mozzarella",
+      "alias": [
+        "mozzarella"
+      ],
+      "grupo": "lacteos",
+      "por100g": {
+        "kcal": 227,
+        "proteina_g": 16.5,
+        "hidratos_g": 0.7,
+        "azucares_g": 0.7,
+        "fibra_g": 0,
+        "grasa_g": 17.7,
+        "grasa_sat_g": 11.7,
+        "grasa_mono_g": 4.24,
+        "grasa_poli_g": 0.45,
+        "alcohol_g": 0,
+        "colesterol_mg": 79.0,
+        "sal_g": 0.6,
+        "agua_g": 62.7,
+        "calcio_mg": 598,
+        "hierro_mg": 0.44,
+        "magnesio_mg": 20.0,
+        "fosforo_mg": 354,
+        "potasio_mg": 76.0,
+        "sodio_mg": 240,
+        "zinc_mg": 2.92,
+        "yodo_ug": 37.2,
+        "selenio_ug": 16.3,
+        "vit_a_ug": 179,
+        "vit_d_ug": 0.4,
+        "vit_e_mg": 0.19,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.03,
+        "vit_b2_mg": 0.28,
+        "vit_b3_mg": 0.1,
+        "vit_b6_mg": 0.037,
+        "folatos_ug": 7.0,
+        "vit_b12_ug": 2.28
+      },
+      "raciones": [
+        {
+          "nombre": "bola",
+          "g": 125
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "19590",
+        "nombre_original": "Mozzarella cheese, from cow's milk",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "queso-emmental",
+      "nombre": "Queso emmental",
+      "alias": [
+        "queso curado",
+        "emmental"
+      ],
+      "grupo": "lacteos",
+      "por100g": {
+        "kcal": 373,
+        "proteina_g": 27.9,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 28.8,
+        "grasa_sat_g": 19.7,
+        "grasa_mono_g": 6.58,
+        "grasa_poli_g": 0.54,
+        "alcohol_g": 0,
+        "colesterol_mg": 96.3,
+        "sal_g": 0.61,
+        "agua_g": 39.1,
+        "calcio_mg": 978,
+        "hierro_mg": 0.15,
+        "magnesio_mg": 48.9,
+        "fosforo_mg": 640,
+        "potasio_mg": 97.4,
+        "sodio_mg": 245,
+        "zinc_mg": 3.48,
+        "yodo_ug": 26.0,
+        "selenio_ug": 0,
+        "vit_a_ug": 232,
+        "vit_d_ug": 0.78,
+        "vit_e_mg": 0.74,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.033,
+        "vit_b2_mg": 0.41,
+        "vit_b3_mg": 0.095,
+        "vit_b6_mg": 0.087,
+        "folatos_ug": 20.0,
+        "vit_b12_ug": 1.84
+      },
+      "raciones": [
+        {
+          "nombre": "loncha",
+          "g": 20
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "12115",
+        "nombre_original": "Emmental cheese, from cow's milk",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "queso-feta",
+      "nombre": "Queso feta",
+      "alias": [
+        "feta"
+      ],
+      "grupo": "lacteos",
+      "por100g": {
+        "kcal": 284,
+        "proteina_g": 15.1,
+        "hidratos_g": 0.45,
+        "azucares_g": 0,
+        "fibra_g": 0.2,
+        "grasa_g": 24.3,
+        "grasa_sat_g": 16.8,
+        "grasa_mono_g": 4.93,
+        "grasa_poli_g": 0.82,
+        "alcohol_g": 0,
+        "colesterol_mg": 65.2,
+        "sal_g": 2.27,
+        "agua_g": 55.2,
+        "calcio_mg": 220,
+        "hierro_mg": 0.08,
+        "magnesio_mg": 12.0,
+        "fosforo_mg": 190,
+        "potasio_mg": 66.0,
+        "sodio_mg": 908,
+        "zinc_mg": 1.2,
+        "yodo_ug": 80.0,
+        "selenio_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.4,
+        "vit_b1_mg": 0.016,
+        "vit_b2_mg": 0.27,
+        "vit_b3_mg": 0.18,
+        "vit_b6_mg": 0,
+        "folatos_ug": 18.9,
+        "vit_b12_ug": 0.53
+      },
+      "raciones": [
+        {
+          "nombre": "ración",
+          "g": 30
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "12066",
+        "nombre_original": "Feta cheese, 70% min. from ewe's milk, 30% min. from goat's milk",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "platano",
+      "nombre": "Plátano",
+      "alias": [
+        "banana",
+        "plátano"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 87.6,
+        "proteina_g": 1.06,
+        "hidratos_g": 19.7,
+        "azucares_g": 15.6,
+        "fibra_g": 2.7,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 75.8,
+        "calcio_mg": 5.1,
+        "hierro_mg": 0.2,
+        "magnesio_mg": 28.0,
+        "fosforo_mg": 29.0,
+        "potasio_mg": 320,
+        "sodio_mg": 0,
+        "zinc_mg": 0.14,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 2.38,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 7.16,
+        "vit_b1_mg": 0.054,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.39,
+        "vit_b6_mg": 0.18,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad sin piel",
+          "g": 120
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13005",
+        "nombre_original": "Banana, flesh without skin, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "manzana",
+      "nombre": "Manzana con piel",
+      "alias": [
+        "manzana"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 54.0,
+        "proteina_g": 0.25,
+        "hidratos_g": 11.6,
+        "azucares_g": 10.6,
+        "fibra_g": 1.4,
+        "grasa_g": 0.25,
+        "grasa_sat_g": 0.052,
+        "grasa_mono_g": 0.007,
+        "grasa_poli_g": 0.051,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.004,
+        "agua_g": 85.4,
+        "calcio_mg": 5.34,
+        "hierro_mg": 0.099,
+        "magnesio_mg": 6.47,
+        "fosforo_mg": 11.4,
+        "potasio_mg": 119,
+        "sodio_mg": 1.5,
+        "zinc_mg": 0.031,
+        "yodo_ug": 0.37,
+        "selenio_ug": 0,
+        "vit_a_ug": 1.78,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.19,
+        "vit_c_mg": 4.6,
+        "vit_b1_mg": 0.016,
+        "vit_b2_mg": 0.026,
+        "vit_b3_mg": 0.081,
+        "vit_b6_mg": 0.044,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 180
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13039",
+        "nombre_original": "Apple, flesh and skin, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pera",
+      "nombre": "Pera con piel",
+      "alias": [
+        "pera"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 56.6,
+        "proteina_g": 0.36,
+        "hidratos_g": 12.3,
+        "azucares_g": 9.75,
+        "fibra_g": 2.9,
+        "grasa_g": 0.27,
+        "grasa_sat_g": 0.067,
+        "grasa_mono_g": 0.084,
+        "grasa_poli_g": 0.094,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.004,
+        "agua_g": 83.5,
+        "calcio_mg": 6.46,
+        "hierro_mg": 0.072,
+        "magnesio_mg": 8.23,
+        "fosforo_mg": 12.0,
+        "potasio_mg": 132,
+        "sodio_mg": 1.8,
+        "zinc_mg": 0.097,
+        "yodo_ug": 0.88,
+        "selenio_ug": 0,
+        "vit_a_ug": 1.17,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.12,
+        "vit_c_mg": 4.3,
+        "vit_b1_mg": 0.012,
+        "vit_b2_mg": 0.026,
+        "vit_b3_mg": 0.16,
+        "vit_b6_mg": 0.029,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 170
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13037",
+        "nombre_original": "Pear, flesh and skin, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "naranja",
+      "nombre": "Naranja",
+      "alias": [
+        "naranja"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 42.0,
+        "proteina_g": 0.75,
+        "hidratos_g": 8.03,
+        "azucares_g": 7.6,
+        "fibra_g": 2.7,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 87.3,
+        "calcio_mg": 66.0,
+        "hierro_mg": 0.57,
+        "magnesio_mg": 15.0,
+        "fosforo_mg": 38.0,
+        "potasio_mg": 180,
+        "sodio_mg": 0,
+        "zinc_mg": 0.25,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.21,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.19,
+        "vit_c_mg": 47.5,
+        "vit_b1_mg": 0.045,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.37,
+        "vit_b6_mg": 0,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad pelada",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13034",
+        "nombre_original": "Orange, flesh without skin, without seeds, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "fresas",
+      "nombre": "Fresas",
+      "alias": [
+        "fresa",
+        "fresón"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 35.1,
+        "proteina_g": 0.63,
+        "hidratos_g": 6.03,
+        "azucares_g": 5.6,
+        "fibra_g": 3.8,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 90.3,
+        "calcio_mg": 18.0,
+        "hierro_mg": 0.19,
+        "magnesio_mg": 12.0,
+        "fosforo_mg": 23.0,
+        "potasio_mg": 140,
+        "sodio_mg": 0,
+        "zinc_mg": 0.11,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.21,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.3,
+        "vit_c_mg": 54.0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.21,
+        "vit_b6_mg": 0.04,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "tazón",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13014",
+        "nombre_original": "Strawberry, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "kiwi",
+      "nombre": "Kiwi",
+      "alias": [
+        "kiwi"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 60.9,
+        "proteina_g": 0.88,
+        "hidratos_g": 11.0,
+        "azucares_g": 8.9,
+        "fibra_g": 2.4,
+        "grasa_g": 0.6,
+        "grasa_sat_g": 0.13,
+        "grasa_mono_g": 0.16,
+        "grasa_poli_g": 0.25,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 83.5,
+        "calcio_mg": 29.0,
+        "hierro_mg": 0.16,
+        "magnesio_mg": 12.0,
+        "fosforo_mg": 26.0,
+        "potasio_mg": 290,
+        "sodio_mg": 0,
+        "zinc_mg": 0.12,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 3.17,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.96,
+        "vit_c_mg": 81.9,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0.021,
+        "vit_b3_mg": 0.23,
+        "vit_b6_mg": 0.036,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad pelada",
+          "g": 75
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13021",
+        "nombre_original": "Kiwi fruit, flesh without skin, with seeds, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "arandanos",
+      "nombre": "Arándanos",
+      "alias": [
+        "arándanos"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 57.7,
+        "proteina_g": 0.87,
+        "hidratos_g": 10.6,
+        "azucares_g": 9.96,
+        "fibra_g": 2.4,
+        "grasa_g": 0.33,
+        "grasa_sat_g": 0.028,
+        "grasa_mono_g": 0.047,
+        "grasa_poli_g": 0.15,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.003,
+        "agua_g": 84.2,
+        "calcio_mg": 6.0,
+        "hierro_mg": 0.28,
+        "magnesio_mg": 6.0,
+        "fosforo_mg": 12.0,
+        "potasio_mg": 77.0,
+        "sodio_mg": 1.0,
+        "zinc_mg": 0.16,
+        "yodo_ug": 0.5,
+        "selenio_ug": 0,
+        "vit_a_ug": 2.67,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.57,
+        "vit_c_mg": 9.7,
+        "vit_b1_mg": 0.037,
+        "vit_b2_mg": 0.041,
+        "vit_b3_mg": 0.42,
+        "vit_b6_mg": 0.052,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "puñado",
+          "g": 50
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13028",
+        "nombre_original": "Blueberry, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "uva",
+      "nombre": "Uva",
+      "alias": [
+        "uvas"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 71.0,
+        "proteina_g": 0.7,
+        "hidratos_g": 16.3,
+        "azucares_g": 15.4,
+        "fibra_g": 1.11,
+        "grasa_g": 0.25,
+        "grasa_sat_g": 0.025,
+        "grasa_mono_g": 0.008,
+        "grasa_poli_g": 0.023,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 81.2,
+        "calcio_mg": 11.2,
+        "hierro_mg": 0.23,
+        "magnesio_mg": 7.38,
+        "fosforo_mg": 15.2,
+        "potasio_mg": 193,
+        "sodio_mg": 0,
+        "zinc_mg": 0.028,
+        "yodo_ug": 7.45,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.99,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.33,
+        "vit_c_mg": 3.03,
+        "vit_b1_mg": 0.042,
+        "vit_b2_mg": 0.009,
+        "vit_b3_mg": 0.07,
+        "vit_b6_mg": 0.05,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "racimo pequeño",
+          "g": 120
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13395",
+        "nombre_original": "Grape, raw (average)",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pina",
+      "nombre": "Piña",
+      "alias": [
+        "piña"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 51.6,
+        "proteina_g": 0.25,
+        "hidratos_g": 11.7,
+        "azucares_g": 10.5,
+        "fibra_g": 1.2,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 85.5,
+        "calcio_mg": 8.0,
+        "hierro_mg": 0.17,
+        "magnesio_mg": 15.0,
+        "fosforo_mg": 8.1,
+        "potasio_mg": 140,
+        "sodio_mg": 0,
+        "zinc_mg": 0.08,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 5.58,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 46.1,
+        "vit_b1_mg": 0.056,
+        "vit_b2_mg": 0.033,
+        "vit_b3_mg": 0.31,
+        "vit_b6_mg": 0.052,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "rodaja",
+          "g": 100
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13002",
+        "nombre_original": "Pineapple, flesh without skin, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "sandia",
+      "nombre": "Sandía",
+      "alias": [
+        "sandía"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 35.4,
+        "proteina_g": 0.69,
+        "hidratos_g": 8.33,
+        "azucares_g": 7.9,
+        "fibra_g": 0.5,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 91.0,
+        "calcio_mg": 6.0,
+        "hierro_mg": 0.16,
+        "magnesio_mg": 11.0,
+        "fosforo_mg": 9.7,
+        "potasio_mg": 100,
+        "sodio_mg": 0,
+        "zinc_mg": 0.09,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 102,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 4.26,
+        "vit_b1_mg": 0.015,
+        "vit_b2_mg": 0.01,
+        "vit_b3_mg": 0.3,
+        "vit_b6_mg": 0.064,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "tajada",
+          "g": 250
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13036",
+        "nombre_original": "Watermelon, flesh without skin, without seeds, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "melocoton",
+      "nombre": "Melocotón",
+      "alias": [
+        "melocotón"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 37.9,
+        "proteina_g": 0.91,
+        "hidratos_g": 7.55,
+        "azucares_g": 6.83,
+        "fibra_g": 1.5,
+        "grasa_g": 0.25,
+        "grasa_sat_g": 0.019,
+        "grasa_mono_g": 0.067,
+        "grasa_poli_g": 0.086,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 88.9,
+        "calcio_mg": 7.32,
+        "hierro_mg": 0.15,
+        "magnesio_mg": 11.2,
+        "fosforo_mg": 20.0,
+        "potasio_mg": 215,
+        "sodio_mg": 0,
+        "zinc_mg": 0.12,
+        "yodo_ug": 0.55,
+        "selenio_ug": 0.28,
+        "vit_a_ug": 13.5,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.73,
+        "vit_c_mg": 6.6,
+        "vit_b1_mg": 0.024,
+        "vit_b2_mg": 0.031,
+        "vit_b3_mg": 0.81,
+        "vit_b6_mg": 0.025,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13043",
+        "nombre_original": "Peach, flesh and skin, pitted, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "mango",
+      "nombre": "Mango",
+      "alias": [
+        "mango"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 71.1,
+        "proteina_g": 0.63,
+        "hidratos_g": 14.3,
+        "azucares_g": 12.9,
+        "fibra_g": 1.6,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 81.1,
+        "calcio_mg": 12.0,
+        "hierro_mg": 0.09,
+        "magnesio_mg": 11.0,
+        "fosforo_mg": 12.0,
+        "potasio_mg": 150,
+        "sodio_mg": 0,
+        "zinc_mg": 0.11,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 72.0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 2.05,
+        "vit_c_mg": 25.0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.72,
+        "vit_b6_mg": 0.1,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "medio mango",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13025",
+        "nombre_original": "Mango, flesh without skin, pitted, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "datiles",
+      "nombre": "Dátiles secos",
+      "alias": [
+        "dátil",
+        "dátiles"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 287,
+        "proteina_g": 1.81,
+        "hidratos_g": 64.7,
+        "azucares_g": 64.7,
+        "fibra_g": 7.3,
+        "grasa_g": 0.25,
+        "grasa_sat_g": 0.075,
+        "grasa_mono_g": 0.12,
+        "alcohol_g": 0,
+        "colesterol_mg": 0.2,
+        "sal_g": 0.098,
+        "agua_g": 22.9,
+        "calcio_mg": 44.9,
+        "hierro_mg": 0.9,
+        "magnesio_mg": 47.3,
+        "fosforo_mg": 62.0,
+        "potasio_mg": 696,
+        "sodio_mg": 39.0,
+        "zinc_mg": 0.23,
+        "yodo_ug": 1.4,
+        "selenio_ug": 3.05,
+        "vit_a_ug": 7.42,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.05,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.05,
+        "vit_b2_mg": 0.06,
+        "vit_b3_mg": 1.61,
+        "vit_b6_mg": 0.25,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 8
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13011",
+        "nombre_original": "Date, flesh and skin, pitted, dried",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pasas",
+      "nombre": "Uvas pasas",
+      "alias": [
+        "pasas"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 322,
+        "proteina_g": 3.0,
+        "hidratos_g": 73.2,
+        "azucares_g": 70.3,
+        "fibra_g": 4.2,
+        "grasa_g": 0.9,
+        "grasa_sat_g": 0.31,
+        "grasa_mono_g": 0.34,
+        "grasa_poli_g": 0.18,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.013,
+        "agua_g": 16.0,
+        "calcio_mg": 54.0,
+        "hierro_mg": 1.7,
+        "magnesio_mg": 35.0,
+        "fosforo_mg": 82.0,
+        "potasio_mg": 960,
+        "sodio_mg": 5.0,
+        "zinc_mg": 0.24,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.21,
+        "vit_d_ug": 0,
+        "vit_e_mg": 1.67,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.075,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.53,
+        "vit_b6_mg": 0.061,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "puñado",
+          "g": 30
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13046",
+        "nombre_original": "Raisin",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "aguacate",
+      "nombre": "Aguacate",
+      "alias": [
+        "aguacate"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 203,
+        "proteina_g": 1.56,
+        "hidratos_g": 0,
+        "azucares_g": 0.4,
+        "fibra_g": 3.6,
+        "grasa_g": 20.6,
+        "grasa_sat_g": 4.51,
+        "grasa_mono_g": 12.3,
+        "grasa_poli_g": 2.83,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.015,
+        "agua_g": 70.3,
+        "calcio_mg": 9.4,
+        "hierro_mg": 0.34,
+        "magnesio_mg": 21.0,
+        "fosforo_mg": 38.0,
+        "potasio_mg": 430,
+        "sodio_mg": 6.0,
+        "zinc_mg": 0.43,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.21,
+        "vit_d_ug": 0,
+        "vit_e_mg": 2.23,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.052,
+        "vit_b2_mg": 0.037,
+        "vit_b3_mg": 1.56,
+        "vit_b6_mg": 0.17,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "medio aguacate",
+          "g": 80
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "13004",
+        "nombre_original": "Avocado, flesh without skin, pitted, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "zumo-naranja",
+      "nombre": "Zumo de naranja natural",
+      "alias": [
+        "zumo de naranja"
+      ],
+      "grupo": "frutas",
+      "por100g": {
+        "kcal": 44.8,
+        "proteina_g": 0.7,
+        "hidratos_g": 9.19,
+        "azucares_g": 8.4,
+        "fibra_g": 0.2,
+        "grasa_g": 0.2,
+        "grasa_sat_g": 0.024,
+        "grasa_mono_g": 0.036,
+        "grasa_poli_g": 0.04,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 88.3,
+        "calcio_mg": 10.5,
+        "hierro_mg": 0.079,
+        "magnesio_mg": 13.2,
+        "fosforo_mg": 17.0,
+        "potasio_mg": 200,
+        "sodio_mg": 0,
+        "zinc_mg": 0.027,
+        "yodo_ug": 1.0,
+        "selenio_ug": 0,
+        "vit_a_ug": 2.75,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.04,
+        "vit_c_mg": 50.0,
+        "vit_b1_mg": 0.09,
+        "vit_b2_mg": 0.03,
+        "vit_b3_mg": 0.4,
+        "vit_b6_mg": 0.04,
+        "folatos_ug": 30.0,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "vaso",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "2013",
+        "nombre_original": "Orange juice, fresh",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "tomate",
+      "nombre": "Tomate",
+      "alias": [
+        "tomate"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 19.2,
+        "proteina_g": 0.6,
+        "hidratos_g": 3.69,
+        "azucares_g": 3.22,
+        "fibra_g": 1.02,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 94.1,
+        "calcio_mg": 6.78,
+        "hierro_mg": 0.19,
+        "magnesio_mg": 7.49,
+        "fosforo_mg": 21.3,
+        "potasio_mg": 225,
+        "sodio_mg": 0,
+        "zinc_mg": 0.092,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 72.9,
+        "vit_e_mg": 0.52,
+        "vit_c_mg": 20.1,
+        "vit_b2_mg": 0.006,
+        "vit_b3_mg": 0.51,
+        "vit_b6_mg": 0.073
+      },
+      "raciones": [
+        {
+          "nombre": "unidad mediana",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20385",
+        "nombre_original": "Tomato, raw (average)",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "lechuga",
+      "nombre": "Lechuga",
+      "alias": [
+        "lechuga",
+        "ensalada verde"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 14.7,
+        "proteina_g": 1.35,
+        "hidratos_g": 1.22,
+        "azucares_g": 0.73,
+        "fibra_g": 1.1,
+        "grasa_g": 0.2,
+        "grasa_sat_g": 0.022,
+        "grasa_mono_g": 0.006,
+        "grasa_poli_g": 0.09,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.021,
+        "agua_g": 95.4,
+        "calcio_mg": 64.6,
+        "hierro_mg": 1.1,
+        "magnesio_mg": 14.9,
+        "fosforo_mg": 30.0,
+        "potasio_mg": 206,
+        "sodio_mg": 8.47,
+        "zinc_mg": 0.2,
+        "yodo_ug": 1.22,
+        "selenio_ug": 2.33,
+        "vit_a_ug": 303,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.18,
+        "vit_c_mg": 5.53,
+        "vit_b1_mg": 0.064,
+        "vit_b2_mg": 0.073,
+        "vit_b3_mg": 0.35,
+        "vit_b6_mg": 0.091,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "plato de ensalada",
+          "g": 100
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20031",
+        "nombre_original": "Lettuce, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "brocoli-cocido",
+      "nombre": "Brócoli cocinado",
+      "alias": [
+        "brócoli"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 30.0,
+        "proteina_g": 3.17,
+        "hidratos_g": 1.79,
+        "azucares_g": 1.06,
+        "fibra_g": 2.59,
+        "grasa_g": 0.6,
+        "grasa_sat_g": 0.2,
+        "grasa_mono_g": 0.17,
+        "grasa_poli_g": 0.19,
+        "alcohol_g": 0,
+        "sal_g": 0.036,
+        "agua_g": 91.6,
+        "calcio_mg": 39.4,
+        "hierro_mg": 0.46,
+        "magnesio_mg": 17.1,
+        "fosforo_mg": 55.8,
+        "potasio_mg": 217,
+        "sodio_mg": 14.5,
+        "zinc_mg": 0.36,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 47.6,
+        "vit_e_mg": 1.99,
+        "vit_c_mg": 19.4,
+        "vit_b1_mg": 0.034,
+        "vit_b2_mg": 0.056,
+        "vit_b3_mg": 0.43,
+        "vit_b6_mg": 0.1
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20351",
+        "nombre_original": "Broccoli, cooked (average)",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "espinacas-cocidas",
+      "nombre": "Espinacas cocinadas",
+      "alias": [
+        "espinacas"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 19.6,
+        "proteina_g": 3.2,
+        "hidratos_g": 0.25,
+        "azucares_g": 0,
+        "fibra_g": 2.7,
+        "grasa_g": 0.14,
+        "grasa_sat_g": 0.054,
+        "grasa_mono_g": 0.004,
+        "grasa_poli_g": 0.082,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.069,
+        "agua_g": 92.8,
+        "calcio_mg": 140,
+        "hierro_mg": 2.14,
+        "magnesio_mg": 54.4,
+        "fosforo_mg": 40.0,
+        "potasio_mg": 396,
+        "sodio_mg": 27.6,
+        "zinc_mg": 0.65,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 134,
+        "vit_d_ug": 0,
+        "vit_e_mg": 2.4,
+        "vit_c_mg": 2.1,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0.1,
+        "vit_b3_mg": 0.24,
+        "vit_b6_mg": 0.06,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20027",
+        "nombre_original": "Spinach, cooked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "zanahoria",
+      "nombre": "Zanahoria cruda",
+      "alias": [
+        "zanahoria"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 30.2,
+        "proteina_g": 0.78,
+        "hidratos_g": 5.16,
+        "azucares_g": 4.85,
+        "fibra_g": 2.9,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.12,
+        "agua_g": 90.0,
+        "calcio_mg": 36.2,
+        "hierro_mg": 0,
+        "magnesio_mg": 13.6,
+        "fosforo_mg": 24.8,
+        "potasio_mg": 274,
+        "sodio_mg": 49.0,
+        "zinc_mg": 0,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 1100,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.21,
+        "vit_c_mg": 3.73,
+        "vit_b1_mg": 0.05,
+        "vit_b2_mg": 0.03,
+        "vit_b3_mg": 0.41,
+        "vit_b6_mg": 0.14,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 80
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20009",
+        "nombre_original": "Carrot, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "cebolla",
+      "nombre": "Cebolla cruda",
+      "alias": [
+        "cebolla"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 39.0,
+        "proteina_g": 1.1,
+        "hidratos_g": 6.25,
+        "azucares_g": 4.8,
+        "fibra_g": 1.7,
+        "grasa_g": 0.62,
+        "grasa_sat_g": 0.2,
+        "grasa_mono_g": 0.013,
+        "grasa_poli_g": 0.017,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.098,
+        "agua_g": 89.6,
+        "calcio_mg": 25.0,
+        "hierro_mg": 0.0,
+        "magnesio_mg": 9.0,
+        "fosforo_mg": 37.0,
+        "potasio_mg": 190,
+        "sodio_mg": 39.0,
+        "zinc_mg": 0.23,
+        "yodo_ug": 0,
+        "selenio_ug": 2.3,
+        "vit_a_ug": 2.08,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.02,
+        "vit_c_mg": 3.9,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0.1,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad mediana",
+          "g": 110
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20034",
+        "nombre_original": "Onion, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pimiento",
+      "nombre": "Pimiento crudo",
+      "alias": [
+        "pimiento rojo",
+        "pimiento verde"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 22.6,
+        "proteina_g": 0.8,
+        "hidratos_g": 3.5,
+        "azucares_g": 1.5,
+        "fibra_g": 1.5,
+        "grasa_g": 0.27,
+        "grasa_sat_g": 0.071,
+        "grasa_mono_g": 0.02,
+        "grasa_poli_g": 0.16,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.021,
+        "agua_g": 92.1,
+        "calcio_mg": 7.7,
+        "hierro_mg": 0.4,
+        "magnesio_mg": 11.9,
+        "fosforo_mg": 22.5,
+        "potasio_mg": 155,
+        "sodio_mg": 8.4,
+        "zinc_mg": 0.13,
+        "yodo_ug": 0,
+        "selenio_ug": 0.1,
+        "vit_a_ug": 70.5,
+        "vit_d_ug": 0,
+        "vit_e_mg": 1.44,
+        "vit_c_mg": 121,
+        "vit_b1_mg": 0.041,
+        "vit_b2_mg": 0.041,
+        "vit_b3_mg": 0.74,
+        "vit_b6_mg": 0.38
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 150
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20041",
+        "nombre_original": "Sweet pepper, green, yellow or red, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "calabacin",
+      "nombre": "Calabacín cocinado",
+      "alias": [
+        "calabacín"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 15.5,
+        "proteina_g": 0.93,
+        "hidratos_g": 1.4,
+        "azucares_g": 0,
+        "fibra_g": 1.5,
+        "grasa_g": 0.36,
+        "grasa_sat_g": 0.1,
+        "grasa_mono_g": 0.029,
+        "grasa_poli_g": 0.15,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.098,
+        "agua_g": 93.8,
+        "calcio_mg": 19.3,
+        "hierro_mg": 0.32,
+        "magnesio_mg": 22.3,
+        "fosforo_mg": 65.0,
+        "potasio_mg": 238,
+        "sodio_mg": 39.0,
+        "zinc_mg": 0.22,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 14.4,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.12,
+        "vit_c_mg": 2.9,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20021",
+        "nombre_original": "Courgette or zucchini, flesh and skin, cooked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "judias-verdes-cocidas",
+      "nombre": "Judías verdes cocidas",
+      "alias": [
+        "judías verdes"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 29.4,
+        "proteina_g": 2.0,
+        "hidratos_g": 3.0,
+        "azucares_g": 0,
+        "fibra_g": 4.0,
+        "grasa_g": 0.17,
+        "grasa_sat_g": 0.048,
+        "grasa_mono_g": 0.009,
+        "grasa_poli_g": 0.11,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.4,
+        "agua_g": 89.3,
+        "calcio_mg": 55.3,
+        "hierro_mg": 0.6,
+        "magnesio_mg": 22.3,
+        "fosforo_mg": 36.0,
+        "potasio_mg": 174,
+        "sodio_mg": 5.8,
+        "zinc_mg": 0.2,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 11.4,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.45,
+        "vit_c_mg": 5.0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0.08,
+        "vit_b3_mg": 0.34,
+        "vit_b6_mg": 0,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20030",
+        "nombre_original": "French bean, cooked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pepino",
+      "nombre": "Pepino con piel",
+      "alias": [
+        "pepino"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 16.8,
+        "proteina_g": 0.65,
+        "hidratos_g": 2.87,
+        "azucares_g": 1.67,
+        "fibra_g": 0.5,
+        "grasa_g": 0.11,
+        "grasa_sat_g": 0.037,
+        "grasa_mono_g": 0.005,
+        "grasa_poli_g": 0.032,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.012,
+        "agua_g": 95.2,
+        "calcio_mg": 19.2,
+        "hierro_mg": 0.13,
+        "magnesio_mg": 13.6,
+        "fosforo_mg": 24.0,
+        "potasio_mg": 157,
+        "sodio_mg": 4.8,
+        "zinc_mg": 0.095,
+        "yodo_ug": 1.18,
+        "selenio_ug": 0,
+        "vit_a_ug": 3.75,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.03,
+        "vit_c_mg": 2.8,
+        "vit_b1_mg": 0.027,
+        "vit_b2_mg": 0.033,
+        "vit_b3_mg": 0.098,
+        "vit_b6_mg": 0.04,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20019",
+        "nombre_original": "Cucumber, flesh and skin, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "champinones",
+      "nombre": "Champiñones y setas crudos",
+      "alias": [
+        "champiñones",
+        "setas"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 24.3,
+        "proteina_g": 2.42,
+        "hidratos_g": 2.25,
+        "azucares_g": 1.74,
+        "fibra_g": 1.63,
+        "grasa_g": 0.34,
+        "grasa_sat_g": 0.05,
+        "grasa_mono_g": 0.003,
+        "grasa_poli_g": 0.16,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.012,
+        "agua_g": 92.5,
+        "calcio_mg": 7.78,
+        "hierro_mg": 0.5,
+        "magnesio_mg": 10.9,
+        "fosforo_mg": 86.0,
+        "potasio_mg": 318,
+        "sodio_mg": 4.76,
+        "zinc_mg": 0.65,
+        "yodo_ug": 1.88,
+        "selenio_ug": 0,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0.2,
+        "vit_e_mg": 0.01,
+        "vit_c_mg": 2.1,
+        "vit_b1_mg": 0.081,
+        "vit_b2_mg": 0.4,
+        "vit_b3_mg": 3.61,
+        "vit_b6_mg": 0.1,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "ración",
+          "g": 100
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20010",
+        "nombre_original": "Mushroom, all types, raw",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "coliflor-cocida",
+      "nombre": "Coliflor cocida",
+      "alias": [
+        "coliflor"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 20.9,
+        "proteina_g": 1.6,
+        "hidratos_g": 1.6,
+        "azucares_g": 0,
+        "fibra_g": 2.0,
+        "grasa_g": 0.46,
+        "grasa_sat_g": 0.097,
+        "grasa_mono_g": 0.032,
+        "grasa_poli_g": 0.22,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 93.7,
+        "calcio_mg": 19.2,
+        "hierro_mg": 0.31,
+        "magnesio_mg": 12.9,
+        "fosforo_mg": 34.0,
+        "potasio_mg": 238,
+        "sodio_mg": 0,
+        "zinc_mg": 0.22,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 2.08,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.07,
+        "vit_c_mg": 9.7,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0.21,
+        "vit_b6_mg": 0,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "plato",
+          "g": 200
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20017",
+        "nombre_original": "Cauliflower, boiled",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "guisantes-cocidos",
+      "nombre": "Guisantes congelados, cocidos",
+      "alias": [
+        "guisantes"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 65.8,
+        "proteina_g": 5.15,
+        "hidratos_g": 7.95,
+        "azucares_g": 4.65,
+        "fibra_g": 5.5,
+        "grasa_g": 0.27,
+        "grasa_sat_g": 0.049,
+        "grasa_mono_g": 0.024,
+        "grasa_poli_g": 0.13,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.18,
+        "agua_g": 79.5,
+        "calcio_mg": 24.0,
+        "hierro_mg": 1.52,
+        "magnesio_mg": 22.0,
+        "fosforo_mg": 77.0,
+        "potasio_mg": 110,
+        "sodio_mg": 72.0,
+        "zinc_mg": 0.67,
+        "selenio_ug": 1.0,
+        "vit_a_ug": 104,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.03,
+        "vit_c_mg": 9.9,
+        "vit_b1_mg": 0.28,
+        "vit_b2_mg": 0.1,
+        "vit_b3_mg": 1.48,
+        "vit_b6_mg": 0.11,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "ración",
+          "g": 100
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20124",
+        "nombre_original": "Garden peas, frozen, cooked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "maiz-dulce-lata",
+      "nombre": "Maíz dulce en lata, escurrido",
+      "alias": [
+        "maíz"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 105,
+        "proteina_g": 2.66,
+        "hidratos_g": 18.3,
+        "azucares_g": 2.37,
+        "fibra_g": 3.1,
+        "grasa_g": 1.68,
+        "grasa_sat_g": 0.26,
+        "grasa_mono_g": 0.22,
+        "grasa_poli_g": 0.42,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.59,
+        "agua_g": 75.4,
+        "calcio_mg": 3.51,
+        "hierro_mg": 0.35,
+        "magnesio_mg": 26.9,
+        "fosforo_mg": 46.0,
+        "potasio_mg": 224,
+        "sodio_mg": 236,
+        "zinc_mg": 0.39,
+        "yodo_ug": 2.55,
+        "selenio_ug": 0,
+        "vit_a_ug": 1.83,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.07,
+        "vit_c_mg": 2.1,
+        "vit_b1_mg": 0.015,
+        "vit_b2_mg": 0.016,
+        "vit_b3_mg": 0.88,
+        "vit_b6_mg": 0.065,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "lata pequeña",
+          "g": 140
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20066",
+        "nombre_original": "Corn, sweet, canned, drained",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "tomate-triturado",
+      "nombre": "Tomate triturado en lata",
+      "alias": [
+        "tomate triturado",
+        "tomate en conserva"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 21.8,
+        "proteina_g": 0.79,
+        "hidratos_g": 3.15,
+        "azucares_g": 2.55,
+        "fibra_g": 1.9,
+        "grasa_g": 0.25,
+        "grasa_sat_g": 0.034,
+        "grasa_mono_g": 0.04,
+        "grasa_poli_g": 0.1,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.025,
+        "agua_g": 94.8,
+        "calcio_mg": 33.0,
+        "hierro_mg": 0.57,
+        "magnesio_mg": 10.0,
+        "fosforo_mg": 17.0,
+        "potasio_mg": 191,
+        "sodio_mg": 10.0,
+        "zinc_mg": 0.12,
+        "vit_a_ug": 22.1,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0.59,
+        "vit_c_mg": 12.6,
+        "vit_b1_mg": 0.58,
+        "vit_b2_mg": 0.055,
+        "vit_b3_mg": 0.71,
+        "vit_b6_mg": 0.11,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "cucharada",
+          "g": 30
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "20137",
+        "nombre_original": "Tomato, peeled, canned, in juice, solids and liquids",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "gazpacho",
+      "nombre": "Gazpacho envasado",
+      "alias": [
+        "gazpacho"
+      ],
+      "grupo": "verduras",
+      "por100g": {
+        "kcal": 40.2,
+        "proteina_g": 0.81,
+        "hidratos_g": 3.21,
+        "azucares_g": 2.7,
+        "fibra_g": 1.07,
+        "grasa_g": 2.33,
+        "grasa_sat_g": 0.38,
+        "grasa_poli_g": 0.16,
+        "alcohol_g": 0,
+        "sal_g": 0.7,
+        "agua_g": 91.1,
+        "calcio_mg": 11.0,
+        "hierro_mg": 0.11,
+        "magnesio_mg": 8.9,
+        "fosforo_mg": 25.0,
+        "potasio_mg": 210,
+        "sodio_mg": 293,
+        "zinc_mg": 0.1,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 1.31,
+        "vit_c_mg": 1.98,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0.02,
+        "vit_b3_mg": 0.56,
+        "vit_b6_mg": 0.041,
+        "folatos_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "vaso",
+          "g": 250
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "25967",
+        "nombre_original": "Soup, gazpacho type, cold, prepacked",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "aceite-oliva",
+      "nombre": "Aceite de oliva virgen extra",
+      "alias": [
+        "aceite",
+        "AOVE",
+        "aceite de oliva"
+      ],
+      "grupo": "grasas",
+      "por100g": {
+        "kcal": 899,
+        "proteina_g": 0.25,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 99.9,
+        "grasa_sat_g": 15.2,
+        "grasa_mono_g": 73.1,
+        "grasa_poli_g": 7.17,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 0.1,
+        "calcio_mg": 0,
+        "hierro_mg": 0,
+        "magnesio_mg": 0,
+        "fosforo_mg": 0,
+        "potasio_mg": 0,
+        "sodio_mg": 0,
+        "zinc_mg": 0,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 17.5,
+        "vit_d_ug": 0,
+        "vit_e_mg": 22.3,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "cucharada",
+          "g": 10
+        },
+        {
+          "nombre": "cucharadita",
+          "g": 5
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "17270",
+        "nombre_original": "Olive oil, extra virgin",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "aceite-girasol",
+      "nombre": "Aceite de girasol",
+      "alias": [
+        "aceite de girasol"
+      ],
+      "grupo": "grasas",
+      "por100g": {
+        "kcal": 900,
+        "proteina_g": 0.25,
+        "hidratos_g": 0,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 100,
+        "grasa_sat_g": 11.1,
+        "grasa_mono_g": 27.6,
+        "grasa_poli_g": 56.3,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.025,
+        "agua_g": 0,
+        "calcio_mg": 0,
+        "hierro_mg": 0,
+        "magnesio_mg": 0,
+        "fosforo_mg": 0,
+        "potasio_mg": 0,
+        "sodio_mg": 10.0,
+        "zinc_mg": 0,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.21,
+        "vit_d_ug": 0,
+        "vit_e_mg": 57.3,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "cucharada",
+          "g": 10
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "17440",
+        "nombre_original": "Sunflower oil",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "almendras",
+      "nombre": "Almendras con piel, sin sal",
+      "alias": [
+        "almendras"
+      ],
+      "grupo": "frutos-secos",
+      "por100g": {
+        "kcal": 615,
+        "proteina_g": 18.8,
+        "hidratos_g": 9.51,
+        "azucares_g": 4.2,
+        "fibra_g": 12.5,
+        "grasa_g": 51.3,
+        "grasa_sat_g": 4.11,
+        "grasa_mono_g": 34.4,
+        "grasa_poli_g": 10.5,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 4.8,
+        "calcio_mg": 260,
+        "hierro_mg": 3.4,
+        "magnesio_mg": 270,
+        "fosforo_mg": 510,
+        "potasio_mg": 800,
+        "sodio_mg": 0,
+        "zinc_mg": 3.5,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.61,
+        "vit_d_ug": 0,
+        "vit_e_mg": 22.3,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.15,
+        "vit_b2_mg": 0.29,
+        "vit_b3_mg": 1.97,
+        "vit_b6_mg": 0.07,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "puñado",
+          "g": 25
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "15000",
+        "nombre_original": "Almond, with peel, no added salt",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "nueces",
+      "nombre": "Nueces",
+      "alias": [
+        "nueces"
+      ],
+      "grupo": "frutos-secos",
+      "por100g": {
+        "kcal": 709,
+        "proteina_g": 13.3,
+        "hidratos_g": 6.88,
+        "azucares_g": 3.0,
+        "fibra_g": 6.7,
+        "grasa_g": 67.3,
+        "grasa_sat_g": 6.45,
+        "grasa_mono_g": 14.1,
+        "grasa_poli_g": 43.6,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 4.0,
+        "calcio_mg": 75.0,
+        "hierro_mg": 2.2,
+        "magnesio_mg": 140,
+        "fosforo_mg": 360,
+        "potasio_mg": 430,
+        "sodio_mg": 0,
+        "zinc_mg": 2.7,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 1.73,
+        "vit_d_ug": 0,
+        "vit_e_mg": 1.67,
+        "vit_c_mg": 0.77,
+        "vit_b1_mg": 0.3,
+        "vit_b2_mg": 0.05,
+        "vit_b3_mg": 0.4,
+        "vit_b6_mg": 0.19,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "puñado",
+          "g": 25
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "15005",
+        "nombre_original": "Walnut, kernel, dried",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "avellanas",
+      "nombre": "Avellanas sin sal",
+      "alias": [
+        "avellanas"
+      ],
+      "grupo": "frutos-secos",
+      "por100g": {
+        "kcal": 632,
+        "proteina_g": 14.4,
+        "hidratos_g": 7.16,
+        "azucares_g": 4.9,
+        "fibra_g": 11.6,
+        "grasa_g": 56.9,
+        "grasa_sat_g": 4.75,
+        "grasa_mono_g": 44.2,
+        "grasa_poli_g": 5.4,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 7.3,
+        "calcio_mg": 120,
+        "hierro_mg": 3.0,
+        "magnesio_mg": 160,
+        "fosforo_mg": 340,
+        "potasio_mg": 860,
+        "sodio_mg": 0,
+        "zinc_mg": 2.3,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 1.33,
+        "vit_d_ug": 0,
+        "vit_e_mg": 16.3,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.35,
+        "vit_b2_mg": 0.088,
+        "vit_b3_mg": 0.71,
+        "vit_b6_mg": 0.21,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "puñado",
+          "g": 25
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "15004",
+        "nombre_original": "Hazelnut, no added salt",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "pistachos",
+      "nombre": "Pistachos tostados sin sal",
+      "alias": [
+        "pistachos"
+      ],
+      "grupo": "frutos-secos",
+      "por100g": {
+        "kcal": 631,
+        "proteina_g": 18.4,
+        "hidratos_g": 14.9,
+        "azucares_g": 7.75,
+        "fibra_g": 10.2,
+        "grasa_g": 51.6,
+        "grasa_sat_g": 6.45,
+        "grasa_mono_g": 23.7,
+        "grasa_poli_g": 13.4,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.012,
+        "agua_g": 1.85,
+        "calcio_mg": 107,
+        "hierro_mg": 4.03,
+        "magnesio_mg": 102,
+        "fosforo_mg": 469,
+        "potasio_mg": 1010,
+        "sodio_mg": 7.7,
+        "zinc_mg": 2.34,
+        "selenio_ug": 4.7,
+        "vit_a_ug": 13.0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 2.42,
+        "vit_c_mg": 3.0,
+        "vit_b1_mg": 0.7,
+        "vit_b2_mg": 0.23,
+        "vit_b3_mg": 1.37,
+        "vit_b6_mg": 1.12,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "puñado",
+          "g": 25
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "15044",
+        "nombre_original": "Pistachio nut, grilled, no added salt",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "cacahuetes",
+      "nombre": "Cacahuetes tostados sin sal",
+      "alias": [
+        "cacahuetes",
+        "maní"
+      ],
+      "grupo": "frutos-secos",
+      "por100g": {
+        "kcal": 644,
+        "proteina_g": 23.5,
+        "hidratos_g": 14.4,
+        "azucares_g": 6.01,
+        "fibra_g": 5.7,
+        "grasa_g": 51.9,
+        "grasa_sat_g": 6.01,
+        "grasa_mono_g": 40.1,
+        "grasa_poli_g": 2.9,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0,
+        "agua_g": 2.1,
+        "calcio_mg": 52.4,
+        "hierro_mg": 1.7,
+        "magnesio_mg": 176,
+        "fosforo_mg": 368,
+        "potasio_mg": 656,
+        "sodio_mg": 0,
+        "zinc_mg": 2.9,
+        "yodo_ug": 0,
+        "selenio_ug": 8.3,
+        "vit_a_ug": 1.25,
+        "vit_d_ug": 0,
+        "vit_e_mg": 9.6,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.06,
+        "vit_b2_mg": 0.04,
+        "vit_b3_mg": 10.4,
+        "vit_b6_mg": 0.17,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "puñado",
+          "g": 25
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "15053",
+        "nombre_original": "Peanut, grilled, no added salt",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "crema-cacahuete",
+      "nombre": "Crema de cacahuete",
+      "alias": [
+        "mantequilla de cacahuete"
+      ],
+      "grupo": "frutos-secos",
+      "por100g": {
+        "kcal": 643,
+        "proteina_g": 22.2,
+        "hidratos_g": 17.3,
+        "azucares_g": 10.5,
+        "fibra_g": 5.0,
+        "grasa_g": 51.4,
+        "grasa_sat_g": 10.1,
+        "grasa_mono_g": 25.5,
+        "grasa_poli_g": 12.3,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 1.07,
+        "agua_g": 1.23,
+        "calcio_mg": 49.0,
+        "hierro_mg": 1.74,
+        "magnesio_mg": 168,
+        "fosforo_mg": 335,
+        "potasio_mg": 558,
+        "sodio_mg": 426,
+        "zinc_mg": 2.51,
+        "yodo_ug": 1.25,
+        "selenio_ug": 7.2,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 9.1,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.15,
+        "vit_b2_mg": 0.19,
+        "vit_b3_mg": 13.1,
+        "vit_b6_mg": 0.44,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "cucharada",
+          "g": 15
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "15202",
+        "nombre_original": "Peanut butter or peanut paste",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "miel",
+      "nombre": "Miel",
+      "alias": [
+        "miel"
+      ],
+      "grupo": "dulces",
+      "por100g": {
+        "kcal": 331,
+        "proteina_g": 0.65,
+        "hidratos_g": 82.1,
+        "azucares_g": 81.1,
+        "fibra_g": 0,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.01,
+        "agua_g": 17.1,
+        "calcio_mg": 7.93,
+        "hierro_mg": 0.18,
+        "magnesio_mg": 4.26,
+        "fosforo_mg": 4.0,
+        "potasio_mg": 70.3,
+        "sodio_mg": 4.11,
+        "zinc_mg": 0.098,
+        "yodo_ug": 0.67,
+        "selenio_ug": 0,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0.5,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0.038,
+        "vit_b3_mg": 0.12,
+        "vit_b6_mg": 0.024,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "cucharada",
+          "g": 20
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "31008",
+        "nombre_original": "Honey",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "azucar",
+      "nombre": "Azúcar blanco",
+      "alias": [
+        "azúcar"
+      ],
+      "grupo": "dulces",
+      "por100g": {
+        "kcal": 399,
+        "proteina_g": 0,
+        "hidratos_g": 99.7,
+        "azucares_g": 99.7,
+        "fibra_g": 0,
+        "grasa_g": 0,
+        "grasa_sat_g": 0,
+        "grasa_mono_g": 0,
+        "grasa_poli_g": 0,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.005,
+        "agua_g": 0.23,
+        "calcio_mg": 3.69,
+        "hierro_mg": 0.077,
+        "magnesio_mg": 1.65,
+        "fosforo_mg": 0,
+        "potasio_mg": 13.5,
+        "sodio_mg": 2.17,
+        "zinc_mg": 0.02,
+        "yodo_ug": 0.3,
+        "selenio_ug": 0,
+        "vit_a_ug": 0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0.019,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "sobre",
+          "g": 8
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "31016",
+        "nombre_original": "Sugar, white",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "chocolate-negro-70",
+      "nombre": "Chocolate negro 70 %",
+      "alias": [
+        "chocolate negro"
+      ],
+      "grupo": "dulces",
+      "por100g": {
+        "kcal": 591,
+        "proteina_g": 10.4,
+        "hidratos_g": 26.9,
+        "azucares_g": 17.9,
+        "fibra_g": 12.8,
+        "grasa_g": 46.3,
+        "grasa_sat_g": 28.7,
+        "grasa_mono_g": 14.0,
+        "grasa_poli_g": 1.46,
+        "alcohol_g": 0,
+        "colesterol_mg": 6.07,
+        "sal_g": 0.02,
+        "agua_g": 0.9,
+        "calcio_mg": 62.0,
+        "hierro_mg": 11.0,
+        "magnesio_mg": 200,
+        "fosforo_mg": 280,
+        "potasio_mg": 750,
+        "sodio_mg": 8.0,
+        "zinc_mg": 3.0,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 10.7,
+        "vit_d_ug": 2.16,
+        "vit_e_mg": 0.67,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.13,
+        "vit_b2_mg": 0.11,
+        "vit_b3_mg": 0.49,
+        "vit_b6_mg": 0,
+        "folatos_ug": 52.0,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "onza",
+          "g": 10
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "31074",
+        "nombre_original": "Dark chocolate, 70% cocoa, bar",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "mermelada-light",
+      "nombre": "Mermelada de fresa baja en azúcar",
+      "alias": [
+        "mermelada"
+      ],
+      "grupo": "dulces",
+      "por100g": {
+        "kcal": 166,
+        "proteina_g": 0.31,
+        "hidratos_g": 40.3,
+        "azucares_g": 39.6,
+        "fibra_g": 1.37,
+        "grasa_g": 0.1,
+        "grasa_sat_g": 0.032,
+        "grasa_mono_g": 0.036,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.024,
+        "agua_g": 54.3,
+        "calcio_mg": 12.2,
+        "hierro_mg": 0,
+        "magnesio_mg": 8.5,
+        "fosforo_mg": 17.0,
+        "potasio_mg": 61.7,
+        "sodio_mg": 6.7,
+        "zinc_mg": 0,
+        "yodo_ug": 0,
+        "vit_a_ug": 2.08,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 0,
+        "vit_b6_mg": 0
+      },
+      "raciones": [
+        {
+          "nombre": "cucharada",
+          "g": 20
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "30995",
+        "nombre_original": "Jam, strawberry, reduced sugar",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "barrita-cereales-fruta",
+      "nombre": "Barrita de cereales con fruta",
+      "alias": [
+        "barrita de cereales"
+      ],
+      "grupo": "dulces",
+      "por100g": {
+        "kcal": 379,
+        "proteina_g": 5.49,
+        "hidratos_g": 74.1,
+        "azucares_g": 29.6,
+        "fibra_g": 3.8,
+        "grasa_g": 7.07,
+        "grasa_sat_g": 3.44,
+        "grasa_mono_g": 1.57,
+        "grasa_poli_g": 2.06,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.63,
+        "agua_g": 8.68,
+        "calcio_mg": 84.0,
+        "hierro_mg": 2.18,
+        "magnesio_mg": 91.0,
+        "fosforo_mg": 241,
+        "potasio_mg": 392,
+        "sodio_mg": 249,
+        "zinc_mg": 1.6,
+        "yodo_ug": 20.0,
+        "vit_d_ug": 0,
+        "vit_e_mg": 2.5,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0.19,
+        "vit_b2_mg": 0.19,
+        "vit_b3_mg": 2.61,
+        "vit_b6_mg": 0.12,
+        "folatos_ug": 30.0,
+        "vit_b12_ug": 0.24
+      },
+      "raciones": [
+        {
+          "nombre": "unidad",
+          "g": 25
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "31113",
+        "nombre_original": "Cereal bar with fruit",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    },
+    {
+      "id": "cafe",
+      "nombre": "Café solo",
+      "alias": [
+        "café"
+      ],
+      "grupo": "bebidas",
+      "por100g": {
+        "kcal": 5.78,
+        "proteina_g": 0.25,
+        "hidratos_g": 1.35,
+        "azucares_g": 0,
+        "fibra_g": 0,
+        "grasa_g": 0.018,
+        "grasa_sat_g": 0.002,
+        "grasa_mono_g": 0.015,
+        "grasa_poli_g": 0.001,
+        "alcohol_g": 0,
+        "colesterol_mg": 0,
+        "sal_g": 0.007,
+        "agua_g": 97.8,
+        "calcio_mg": 4.3,
+        "hierro_mg": 0,
+        "magnesio_mg": 9.2,
+        "fosforo_mg": 7.4,
+        "potasio_mg": 150,
+        "sodio_mg": 2.7,
+        "zinc_mg": 0,
+        "yodo_ug": 0,
+        "selenio_ug": 0,
+        "vit_a_ug": 0.21,
+        "vit_d_ug": 0,
+        "vit_e_mg": 0,
+        "vit_c_mg": 0,
+        "vit_b1_mg": 0,
+        "vit_b2_mg": 0,
+        "vit_b3_mg": 1.26,
+        "vit_b6_mg": 0.73,
+        "folatos_ug": 0,
+        "vit_b12_ug": 0
+      },
+      "raciones": [
+        {
+          "nombre": "taza",
+          "g": 50
+        }
+      ],
+      "fuente": {
+        "tipo": "ciqual",
+        "codigo": "18004",
+        "nombre_original": "Coffee, non instant no added sugars, ready-to-drink",
+        "fecha": "2026-12-20"
+      },
+      "fiabilidad": "alta"
+    }
+  ]
+}
